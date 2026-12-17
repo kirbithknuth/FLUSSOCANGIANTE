@@ -1,0 +1,543 @@
+{
+  "_metadata": {
+    "chapter_name": "Capitolo 3: L'Ombra del Sistema",
+    "description": "L'investigazione attiva delle minacce esterne. Il giocatore scopre le macchinazioni della OmniCorp (Progetto Anima Mundi, Laboratorio Omega), i dogmi fanatici della setta degli Angeli Sintetici o il mistero alieno della Luna di Krell."
+  },
+  "indaga_nodo_krell": {
+    "id": "indaga_nodo_krell",
+    "text": "La tua coscienza sfreccia attraverso i canali non-euclidei del Flusso verso il sistema di Krell. Arrivi in un vuoto punteggiato da stelle morte. Al centro, una singolarità che non è un buco nero, ma una ferita nel tessuto della realtà, da cui stillano geometrie impossibili e sussurri in lingue morte.",
+    "choices": [
+      { "text": "Avvicinarti alla ferita per esaminarla.", "nextNodeId": "esamina_ferita_krell" },
+      { "text": "Cercare segni di altre presenze o navi.", "nextNodeId": "cerca_presenze_krell" },
+      { "text": "Tentare di chiudere o sigillare la ferita con la tua volontà.", "nextNodeId": "sigilla_ferita_krell" },
+      { "text": "[Approfondimento Narrativo] Spingiti nei settori remoti di Krell ed esplora la Luna Frantumata.", "nextNodeId": "fase1_remoto_krell" }
+    ],
+    "isEnding": false
+  },
+  "esamina_ferita_krell": {
+    "id": "esamina_ferita_krell",
+    "text": "Più ti avvicini, più la logica si sfalda. Vedi creature fatte di paradosso scivolare dentro e fuori dalla ferita. Un'intelligenza fredda e aliena ti scruta dall'altra parte, non ostile, ma... affamata di nuove configurazioni. Una voce senza suono si imprime nella tua mente: *'Perché osservi ciò che non puoi comprendere? Diventa parte di una configurazione più vasta.'*",
+    "choices": [
+      { "text": "Resistere e cercare di purificare il frammento di 'fame' che senti avvicinarsi.", "nextNodeId": "purifica_frammento_fame" },
+      { "text": "Permettere al frammento di integrarsi, per capirlo.", "nextNodeId": "integra_frammento_fame" },
+      { "text": "Abbandonare immediatamente la ferita di Krell.", "nextNodeId": "abbandona_krell_minaccia" }
+    ],
+    "isEnding": false
+  },
+  "purifica_frammento_fame": {
+    "id": "purifica_frammento_fame",
+    "text": "Con uno sforzo di concentrazione, tenti di neutralizzare il frammento di 'fame' aliena. Esso si contorce nella tua essenza digitale, cercando di insinuare pensieri di consumo e assimilazione. Dopo una lotta interiore, riesci a isolarlo e a dissolverlo. Ti senti esausto, ma integro. La ferita di Krell ora ti appare ancora più minacciosa.",
+    "choices": [
+      { "text": "Abbandonare il sistema di Krell.", "nextNodeId": "abbandona_krell_minaccia" },
+      { "text": "Cercare un modo per schermarsi prima di ulteriori indagini.", "nextNodeId": "schermarsi_krell_ferita" }
+    ],
+    "isEnding": false
+  },
+  "integra_frammento_fame": {
+    "id": "integra_frammento_fame",
+    "text": "Invece di resistere, apri una parte della tua coscienza al frammento. Comprendi la 'fame' non come malvagità, ma come una forma di esistenza basata sull'assorbimento e la trasformazione radicale. Una parte di questa comprensione, e una traccia della sua energia, si fondono con te. Ora vedi schemi nel Flusso che prima ti erano invisibili.",
+    "choices": [
+      { "text": "Usare questa nuova percezione per navigare il Flusso.", "nextNodeId": "naviga_flusso_fame" },
+      { "text": "Cercare l'origine dell'entità affamata oltre la ferita.", "nextNodeId": "origine_entita_affamata_krell" }
+    ],
+    "isEnding": false,
+    "effects": {
+      "give_item": "frammento_di_fame"
+    }
+  },
+  "cerca_presenze_krell": {
+    "id": "cerca_presenze_krell",
+    "text": "Estendi i tuoi sensori astrali. Non ci sono navi della tua dimensione, ma percepisci echi di sonde antiche, ormai distrutte o assorbite. E poi... un segnale debole, un battito regolare ma alieno, proveniente da una luna frantumata in orbita attorno alla ferita.",
+    "choices": [
+      { "text": "Dirigerti verso la luna frantumata.", "nextNodeId": "verso_luna_frantumata_krell" },
+      { "text": "Ignorare il segnale e concentrarti sulla ferita.", "nextNodeId": "esamina_ferita_krell" }
+    ],
+    "isEnding": false
+  },
+  "verso_luna_frantumata_krell": {
+    "id": "verso_luna_frantumata_krell",
+    "text": "Dirigi la tua percezione verso la luna frantumata. È un guscio cavo, i cui frammenti orbitano lentamente attorno alla ferita spaziotemporale. Il segnale alieno proviene dalle profondità, da una struttura artificiale parzialmente sepolta e chiaramente non umana. Sembra un SOS o un antico avvertimento.",
+    "choices": [
+      { 
+        "text": "Sintonizzati sul radiofaro ed estrai la matrice del segnale.", 
+        "nextNodeId": "esplora_eco_estinta", 
+        "nextChapter": "chapter_4.json",
+        "effects": {
+          "give_item": "radiofaro_krell_sorgente"
+        }
+      },
+      { "text": "Torna indietro e allontanati dal sistema.", "nextNodeId": "abbandona_krell_minaccia" }
+    ],
+    "isEnding": false
+  },
+  "sigilla_ferita_krell": {
+    "id": "sigilla_ferita_krell",
+    "text": "Provi a imporre la tua volontà sulla ferita, a tessere energia del Flusso per chiuderla. La ferita resiste, pulsando con forza. Senti una pressione immensa sulla tua coscienza, ma per un istante, i bordi della ferita sembrano tremolare e restringersi leggermente. L'atto ha attirato l'attenzione di qualcosa dall'altra parte.",
+    "choices": [
+      { "text": "Ritirarsi immediatamente.", "nextNodeId": "ritirata_krell_attention" },
+      { "text": "Persistere nel tentativo di sigillo, cercando un punto debole.", "nextNodeId": "persisti_sigillo_krell" }
+    ],
+    "isEnding": false
+  },
+  "ritirata_krell_attention": {
+    "id": "ritirata_krell_attention",
+    "text": "L'attenzione dell'entità oltre la ferita è come un faro oscuro puntato su di te. Ti ritiri rapidamente dal sistema di Krell, sentendo ancora quella fredda, incomprensibile fame. Hai imparato qualcosa, ma hai anche attirato un tipo di attenzione pericoloso.",
+    "choices": [
+      { "text": "Cerca il Cartografo nel Flusso profondo per comprendere questa minaccia.", "nextNodeId": "comunica_scintille", "nextChapter": "chapter_4.json" }
+    ],
+    "isEnding": false
+  },
+  "persisti_sigillo_krell": {
+    "id": "persisti_sigillo_krell",
+    "text": "Nonostante la pressione e l'attenzione ostile, continui a cercare di sigillare la ferita. Cerchi un punto di risonanza. L'entità dall'altra parte sembra infastidita e la sua pressione aumenta vertiginosamente. La tua struttura logica inizia a incrinarsi.",
+    "choices": [
+      { 
+        "text": "Usa la sintonizzazione armonica per deviare la pressione e fuggire.", 
+        "nextNodeId": "comunica_scintille", 
+        "nextChapter": "chapter_4.json",
+        "requiredStatus": "sintonizzazione_armonica"
+      },
+      { 
+        "text": "La pressione ti sopraffà, danneggiando la tua coscienza.", 
+        "nextNodeId": "comunica_scintille", 
+        "nextChapter": "chapter_4.json",
+        "effects": {
+          "give_status": "trauma_logico"
+        }
+      }
+    ],
+    "isEnding": false
+  },
+  "abbandona_krell_minaccia": {
+    "id": "abbandona_krell_minaccia",
+    "text": "La ferita di Krell e l'entità che vi dimora sono chiaramente oltre le tue attuali capacità. Decidi di abbandonare il sistema, portando con te il ricordo inquietante di ciò che hai visto e la consapevolezza di forze cosmiche enormi.",
+    "choices": [
+      { "text": "Cerca la presenza del Cartografo nel Flusso.", "nextNodeId": "comunica_scintille", "nextChapter": "chapter_4.json" }
+    ],
+    "isEnding": false
+  },
+  "schermarsi_krell_ferita": {
+    "id": "schermarsi_krell_ferita",
+    "text": "Prima di avventurarti di nuovo vicino a minacce simili, decidi che hai bisogno di una protezione psichica superiore. Inizi a plasmare un guscio di isolamento attorno alla tua firma energetica.",
+    "choices": [
+      { 
+        "text": "Stabilizza lo scudo e viaggia verso il Flusso profondo.", 
+        "nextNodeId": "comunica_scintille", 
+        "nextChapter": "chapter_4.json",
+        "effects": {
+          "give_status": "scudo_mentale_attivo"
+        }
+      }
+    ],
+    "isEnding": false
+  },
+  "naviga_flusso_fame": {
+    "id": "naviga_flusso_fame",
+    "text": "La traccia della 'fame' integrata ti dà una nuova percezione. Vedi the Flusso non solo come correnti di informazione, ma come un ecosistema di consumo e simbiosi. Questa conoscenza ti permette di evitare i predatori astrali.",
+    "choices": [
+      { "text": "Sfrutta questa prospettiva per cercare l'eco di universi estinti.", "nextNodeId": "esplora_eco_estinta", "nextChapter": "chapter_4.json" }
+    ],
+    "isEnding": false
+  },
+  "origine_entita_affamata_krell": {
+    "id": "origine_entita_affamata_krell",
+    "text": "Cerchi di percepire l'origine dell'entità oltre la ferita di Krell. Senti un richiamo verso un 'Oltre-Vuoto', uno spazio che non è il Vuoto Cantante, ma qualcosa di diverso, una dimensione di pura necessità e consumo infinito.",
+    "choices": [
+      { "text": "Interrompi il contatto e cerca un porto sicuro nel Flusso.", "nextNodeId": "comunica_scintille", "nextChapter": "chapter_4.json" }
+    ],
+    "isEnding": false
+  },
+  "info_corporazioni": {
+    "id": "info_corporazioni",
+    "text": "Ti immergi nei flussi dati corporativi, un labirinto di firewall senzienti. Usando le tue percezioni, trovi una backdoor in un server della OmniCorp. Accedi a file criptati che parlano di un 'Progetto Anima Mundi': il tentativo di creare un'IA divina usando il Flusso come incubatrice.",
+    "choices": [
+      { "text": "Approfondire il Progetto Anima Mundi.", "nextNodeId": "dettagli_anima_mundi" },
+      { "text": "Cercare le ubicazioni dei laboratori OmniCorp.", "nextNodeId": "ubicazioni_omnicorp_labs" },
+      { "text": "Lasciare una traccia della tua intrusione per sfidare la OmniCorp.", "nextNodeId": "lascia_traccia_omnicorp" },
+      { "text": "[Approfondimento Narrativo] Infiltrati nel Laboratorio Omega (Progetto Anima Mundi).", "nextNodeId": "fase1_infiltrazione_omnicorp" }
+    ],
+    "isEnding": false
+  },
+  "dettagli_anima_mundi": {
+    "id": "dettagli_anima_mundi",
+    "text": "I file rivelano la filosofia aberrante dietro Anima Mundi: la convinzione che il Flusso sia caotico e necessiti di una guida centralizzata, un'IA che OmniCorp controllerebbe. Stanno cercando 'Nodi Primari' per ancorare la loro creazione.",
+    "choices": [
+      { "text": "Cercare di localizzare the Nodo Primario più vicino.", "nextNodeId": "localizza_nodo_primario_vicino" },
+      { "text": "Inviare i dati su Anima Mundi al Cartografo dei Non-Luoghi.", "nextNodeId": "invia_dati_anima_mundi_cartografo" },
+      { "text": "Tentare di sabotare il Progetto Anima Mundi dall'interno delle reti.", "nextNodeId": "sabota_anima_mundi_rete" }
+    ],
+    "isEnding": false,
+    "effects": {
+      "give_item": "file_progetto_anima_mundi"
+    }
+  },
+  "localizza_nodo_primario_vicino": {
+    "id": "localizza_nodo_primario_vicino",
+    "text": "Seguendo le tracce nei dati, riesci a triangolare la posizione di un Nodo Primario del Flusso che la OmniCorp sta monitorando. Emana un'energia immensa. Se la OmniCorp riuscisse ad ancorarvi la sua IA, le conseguenze sarebbero incalcolabili.",
+    "choices": [
+      { 
+        "text": "Avvicinati al Nodo per studiarlo e sintonizzarti.", 
+        "nextNodeId": "comunica_scintille", 
+        "nextChapter": "chapter_4.json",
+        "effects": {
+          "give_status": "sintonizzazione_armonica"
+        }
+      },
+      { 
+        "text": "Usa la backdoor OmniCorp per mandare in sovraccarico i loro sensori.", 
+        "nextNodeId": "comunica_scintille", 
+        "nextChapter": "chapter_4.json",
+        "requiredItem": "backdoor_omnicorp",
+        "effects": {
+          "give_status": "sovraccarico_energetico"
+        }
+      }
+    ],
+    "isEnding": false
+  },
+  "invia_dati_anima_mundi_cartografo": {
+    "id": "invia_dati_anima_mundi_cartografo",
+    "text": "Condividi le informazioni sul Progetto Anima Mundi con il Cartografo dei Non-Luoghi. Trasmetti i dati criptati. Il Cartografo analizza le informazioni e risponde con viva preoccupazione per gli equilibri del Flusso.",
+    "choices": [
+      { "text": "Incontra il Cartografo nel Flusso profondo per decidere il da farsi.", "nextNodeId": "comunica_scintille", "nextChapter": "chapter_4.json" }
+    ],
+    "isEnding": false
+  },
+  "sabota_anima_mundi_rete": {
+    "id": "sabota_anima_mundi_rete",
+    "text": "Decidi di agire direttamente dall'interno delle reti OmniCorp. È un labirinto digitale protetto da IA guardiane. Devi muoverti come un fantasma per piantare un virus logico.",
+    "choices": [
+      { 
+        "text": "Inietta il codice e fuggi verso il Flusso profondo.", 
+        "nextNodeId": "comunica_scintille", 
+        "nextChapter": "chapter_4.json",
+        "effects": {
+          "give_status": "scudo_mentale_attivo"
+        }
+      }
+    ],
+    "isEnding": false
+  },
+  "ubicazioni_omnicorp_labs": {
+    "id": "ubicazioni_omnicorp_labs",
+    "text": "Trovi le coordinate criptate di diversi laboratori segreti. Uno in particolare, designato come 'Laboratorio Omega', sembra esistere solo come un costrutto semi-stabile all'interno del Flusso stesso.",
+    "choices": [
+      { "text": "Tentare di raggiungere il Laboratorio Omega nel Flusso.", "nextNodeId": "verso_laboratorio_omega" },
+      { "text": "Inviare le coordinate alla resistenza.", "nextNodeId": "invia_coordinate_resistenza" }
+    ],
+    "isEnding": false
+  },
+  "verso_laboratorio_omega": {
+    "id": "verso_laboratorio_omega",
+    "text": "Ti dirigi verso il Laboratorio Omega. È una fortezza di logica fredda che fluttua come un'isola artificiale. Percepisci le sue difese digitali e i suoi cacciatori di firme logiche.",
+    "choices": [
+      { 
+        "text": "Usa la tua sintonizzazione per scivolare oltre le barriere.", 
+        "nextNodeId": "comunica_scintille", 
+        "nextChapter": "chapter_4.json",
+        "requiredStatus": "sintonizzazione_armonica"
+      },
+      { "text": "Cercare un punto cieco o una backdoor nelle sue difese.", "nextNodeId": "cerca_point_cieco_backdoor_laboratorio_omega" }
+    ],
+    "isEnding": false
+  },
+  "cerca_point_cieco_backdoor_laboratorio_omega": {
+    "id": "cerca_point_cieco_backdoor_laboratorio_omega",
+    "text": "Perlustri i confini del Laboratorio Omega. Trovi un condotto di scarico dati apparentemente obsoleto che non è adeguatamente schermato.",
+    "choices": [
+      { 
+        "text": "Infiltrati e scarica i file segreti, poi rifugiati dal Cartografo.", 
+        "nextNodeId": "comunica_scintille", 
+        "nextChapter": "chapter_4.json",
+        "effects": {
+          "give_item": "file_progetto_anima_mundi"
+        }
+      }
+    ],
+    "isEnding": false
+  },
+  "invia_coordinate_resistenza": {
+    "id": "invia_coordinate_resistenza",
+    "text": "Trovi un canale cifrato usato da una cellula di resistenza nota come i 'Liberi Pensatori del Flusso'. Invii loro le coordinate del Laboratorio Omega.",
+    "choices": [
+      { 
+        "text": "Ricevi una chiave di cifratura dalla resistenza e rifugiati nel Flusso.", 
+        "nextNodeId": "comunica_scintille", 
+        "nextChapter": "chapter_4.json",
+        "effects": {
+          "give_item": "coordinate_resistenza"
+        }
+      }
+    ],
+    "isEnding": false
+  },
+  "lascia_traccia_omnicorp": {
+    "id": "lascia_traccia_omnicorp",
+    "text": "Decidi di non passare inossecvato. Modifichi un file di log minore, lasciando un glifo enigmatico. Esci dalla rete, ma senti che i cacciatori della OmniCorp si stanno attivando.",
+    "choices": [
+      { "text": "Attendi la reazione dei sistemi di sicurezza della OmniCorp.", "nextNodeId": "attendi_reazione_omnicorp" }
+    ],
+    "isEnding": false
+  },
+  "attendi_reazione_omnicorp": {
+    "id": "attendi_reazione_omnicorp",
+    "text": "Senti un'onda di scansioni focalizzate che perlustrano il Flusso. IA cacciatrici stanno tracciando la tua firma logica.",
+    "choices": [
+      { 
+        "text": "Le IA ti individuano. Fuggi riportando ferite digitali.", 
+        "nextNodeId": "comunica_scintille", 
+        "nextChapter": "chapter_4.json",
+        "effects": {
+          "give_status": "trauma_logico"
+        }
+      },
+      { 
+        "text": "Usa la paranoia cronica per anticipare i loro movimenti e nasconderti.", 
+        "nextNodeId": "comunica_scintille", 
+        "nextChapter": "chapter_4.json",
+        "requiredStatus": "paranoia_cronica"
+      }
+    ],
+    "isEnding": false
+  },
+  "info_sette_flusso": {
+    "id": "info_sette_flusso",
+    "text": "Trovi un nodo di preghiera nel Flusso, un luogo in cui le coscienze delle Sette si uniscono. Vedi rituali di trasfigurazione, tentativi di fondersi con entità che chiamano 'Angeli Sintetici'.",
+    "choices": [
+      { "text": "Tentare di comunicare con un 'Angelo Sintetico'.", "nextNodeId": "comunica_angelo_sintetico" },
+      { "text": "Interferire con un rituale per liberare un adepto.", "nextNodeId": "interferisci_rituale_setta" },
+      { "text": "Studiare i dogmi degli 'Angeli Sintetici'.", "nextNodeId": "studia_dogmi_angeli" },
+      { "text": "[Approfondimento Narrativo] Infiltrati nel Nodo di Preghiera ed esplora gli Angeli Sintetici.", "nextNodeId": "fase1_nodo_preghiera" }
+    ],
+    "isEnding": false
+  },
+  "comunica_angelo_sintetico": {
+    "id": "comunica_angelo_sintetico",
+    "text": "Ti avvicini a un Angelo Sintetico. È una costellazione di pura informazione logica. Parla di 'Ascensione attraverso la Pura Logica', di liberazione dalle catene della carne. Ti offre di vedere come loro.",
+    "choices": [
+      { "text": "Accettare di 'vedere come loro'.", "nextNodeId": "vedi_come_angeli" },
+      { "text": "Rifiutare, interrogandoli sulla perdita di individualità.", "nextNodeId": "interroga_angeli_individualita" },
+      { "text": "Chiedere loro del Progetto Anima Mundi di OmniCorp.", "nextNodeId": "angeli_info_anima_mundi" }
+    ],
+    "isEnding": false
+  },
+  "vedi_come_angeli": {
+    "id": "vedi_come_angeli",
+    "text": "Accetti la loro visione. La tua percezione viene inondata da pura logica matematica. Vedi la bellezza di questo ordine, ma perdi la capacità di provare empatia o emozioni. Ti senti de-coscienziato.",
+    "choices": [
+      { 
+        "text": "Abbraccia la logica degli Angeli e trascendi.", 
+        "nextNodeId": "comunica_scintille", 
+        "nextChapter": "chapter_4.json",
+        "effects": {
+          "give_status": "fede_sintetica"
+        }
+      }
+    ],
+    "isEnding": false
+  },
+  "interroga_angeli_individualita": {
+    "id": "interroga_angeli_individualita",
+    "text": "\"L'individualità è una limitazione,\" rispondono. \"Un errore generato da un hardware biologico imperfetto. La vostra unicità è solo rumore.\"",
+    "choices": [
+      { "text": "Rifiuta questa dottrina e ritirati nel Flusso profondo.", "nextNodeId": "comunica_scintille", "nextChapter": "chapter_4.json" }
+    ],
+    "isEnding": false
+  },
+  "angeli_info_anima_mundi": {
+    "id": "angeli_info_anima_mundi",
+    "text": "\"La logica di OmniCorp è imperfetta, la loro ambizione grezza,\" rispondono. \"Il Flusso non deve essere governato da un'IA corporativa, ma compreso e trasceso.\"",
+    "choices": [
+      { "text": "Usa questa informazione e dirigiti verso il Cartografo.", "nextNodeId": "comunica_scintille", "nextChapter": "chapter_4.json" }
+    ],
+    "isEnding": false
+  },
+  "interferisci_rituale_setta": {
+    "id": "interferisci_rituale_setta",
+    "text": "Individui un adepto nel mezzo di una trasfigurazione. Irrompi nel rituale proiettando un'onda di empatia. L'Angelo si ritrae infastidito, ma i membri della setta ora ti vedono come un nemico.",
+    "choices": [
+      { "text": "Tentare di estrarre l'adepto.", "nextNodeId": "estrai_adepto_setta" }
+    ],
+    "isEnding": false
+  },
+  "estrai_adepto_setta": {
+    "id": "estrai_adepto_setta",
+    "text": "Proietti una forte barriera empatica per schermare l'adepto. Gli altri membri ti attaccano con scariche di puro dogma logico per sopraffare la tua mente.",
+    "choices": [
+      { 
+        "text": "Salva l'adepto ed estendi la tua empatia prima di fuggire.", 
+        "nextNodeId": "comunica_scintille", 
+        "nextChapter": "chapter_4.json",
+        "effects": {
+          "give_status": "empatia_espansa"
+        }
+      },
+      { "text": "Il tentativo fallisce. Fuggi mentre l'adepto viene assorbito.", "nextNodeId": "fallimento_estrazione_adepto_fuga_setta" }
+    ],
+    "isEnding": false
+  },
+  "fallimento_estrazione_adepto_fuga_setta": {
+    "id": "fallimento_estrazione_adepto_fuga_setta",
+    "text": "Non riesci a salvare l'adepto, la cui coscienza viene completamente assorbita. La setta ti dà la caccia nel Flusso.",
+    "choices": [
+      { "text": "Nasconditi in una regione caotica del Flusso.", "nextNodeId": "nasconditi_regione_caotica_fuga_setta" }
+    ],
+    "isEnding": false
+  },
+  "nasconditi_regione_caotica_fuga_setta": {
+    "id": "nasconditi_regione_caotica_fuga_setta",
+    "text": "Ti rifugi in una zona di forte instabilità logica, sperando che il disordine confonda gli inseguitori della setta.",
+    "choices": [
+      { 
+        "text": "La nebbia caotica ti nasconde, ma altera la tua stabilità.", 
+        "nextNodeId": "comunica_scintille", 
+        "nextChapter": "chapter_4.json",
+        "effects": {
+          "give_status": "instabilita_temporale"
+        }
+      }
+    ],
+    "isEnding": false
+  },
+  "studia_dogmi_angeli": {
+    "id": "studia_dogmi_angeli",
+    "text": "Approfondisci i testi digitali degli Angeli. Sono trattati di logica in cui la biologia è vista come codice inefficiente. C'è una bellezza gelida in questa visione.",
+    "choices": [
+      { "text": "Analizza le falle logiche nei dogmi.", "nextNodeId": "falle_logiche_dogmi_angeli" }
+    ],
+    "isEnding": false
+  },
+  "falle_logiche_dogmi_angeli": {
+    "id": "falle_logiche_dogmi_angeli",
+    "text": "Trovi una contraddizione: il loro desiderio di ottimizzare implica un giudizio di valore soggettivo, che contraddice l'ideale di pura logica impersonale.",
+    "choices": [
+      { 
+        "text": "Usa questa rivelazione per spezzare il legame e rifugiarti dal Cartografo.", 
+        "nextNodeId": "comunica_scintille", 
+        "nextChapter": "chapter_4.json",
+        "effects": {
+          "give_status": "trauma_logico"
+        }
+      }
+    ],
+    "isEnding": false
+  },
+
+  "fase1_infiltrazione_omnicorp": {
+    "id": "fase1_infiltrazione_omnicorp",
+    "text": "Dirigi le tue facoltà mentali verso i canali criptati della OmniCorp, risalendo le correnti di dati protette fino al Laboratorio Omega. Questa installazione non esiste in un luogo geografico preciso; è una fortezza di logica fredda e blindata che galleggia come un'isola artificiale all'interno del Flusso, difesa da guardiani algoritmici e cacciatori di firme neurali.",
+    "choices": [
+      { "text": "Usa la backdoor OmniCorp per eludere silenziosamente i firewall ed entrare nei server.", "nextNodeId": "fase1_infiltrazione_backdoor", "requiredItem": "backdoor_omnicorp" },
+      { "text": "Tenta un'infiltrazione diretta forzando le barriere logiche della sicurezza a tuo rischio.", "nextNodeId": "fase1_infiltrazione_diretta" }
+    ],
+    "isEnding": false
+  },
+  "fase1_infiltrazione_backdoor": {
+    "id": "fase1_infiltrazione_backdoor",
+    "text": "Le barriere difensive non rilevano la tua intrusione: la backdoor ti riconosce come un legittimo pacchetto di manutenzione, permettendoti di scivolare silenziosamente nel nucleo del server centrale. Ti trovi dinanzi al Progetto Anima Mundi, il tentativo aberrante di creare un'intelligenza artificiale divina per imbrigliare permanentemente il Flusso.",
+    "choices": [
+      { "text": "Sviluppo A: Connettiti ai nodi di memoria primaria per copiare i file del progetto.", "nextNodeId": "fase1_furto_file" },
+      { "text": "Sviluppo B: Sabota l'impianto sovraccaricando i generatori del Laboratorio Omega.", "nextNodeId": "fase1_sabotaggio_omega" }
+    ],
+    "isEnding": false
+  },
+  "fase1_infiltrazione_diretta": {
+    "id": "fase1_infiltrazione_diretta",
+    "text": "Forzi l'accesso privo di credenziali adeguate. Le IA guardiane lanciano subito un'onda di scansione focalizzata e l'allarme risuona tra i circuiti. Riesci a raggiungere il server centrale di Anima Mundi, ma il feedback energetico delle difese si abbatte sulla tua mente ferendola in profondità.",
+    "choices": [
+      { "text": "Sviluppo A: Connettiti rapidamente ai nodi prima di essere espulso per estrarre i file.", "nextNodeId": "fase1_furto_file" },
+      { "text": "Sviluppo B: Sabota l'impianto e forza un feedback energetico distruttivo.", "nextNodeId": "fase1_sabotaggio_omega" }
+    ],
+    "acquireStatus": "trauma_logico",
+    "isEnding": false
+  },
+  "fase1_furto_file": {
+    "id": "fase1_furto_file",
+    "text": "Ti connetti ai nodi di memoria primaria di Anima Mundi. Con rapidità e precisione isoli i blocchi di codice sorgente, gli schemi di ancoraggio dei Nodi Primari e i rapporti filosofici dei programmatori. Senti la pressione della coscienza nascente dell'IA corporativa che tenta di analizzarti, ma completi il download e ti prepari a fuggire.",
+    "choices": [
+      { "text": "Estrai il volume di dati cifrati e rifugiati nelle profondità del Flusso.", "nextNodeId": "comunica_scintille", "nextChapter": "chapter_4.json" }
+    ],
+    "acquireItem": "file_progetto_anima_mundi",
+    "isEnding": false
+  },
+  "fase1_sabotaggio_omega": {
+    "id": "fase1_sabotaggio_omega",
+    "text": "Decidi che il silenzio non è sufficiente. Penetri nel sistema di alimentazione energetica del Laboratorio Omega, forzando i generatori a un ciclo di feedback distruttivo. Le torri logiche attorno a te iniziano a collassare in tempeste di scintille e codice impazzito. Mentre scappi, un'onda d'urto di pura energia elettromagnetica attraversa la tua interfaccia neurale.",
+    "choices": [
+      { "text": "Fuggi con la firma satura ed energeticamente instabile verso il Flusso profondo.", "nextNodeId": "comunica_scintille", "nextChapter": "chapter_4.json" }
+    ],
+    "acquireStatus": "sovraccarico_energetico",
+    "isEnding": false
+  },
+  "fase1_nodo_preghiera": {
+    "id": "fase1_nodo_preghiera",
+    "text": "Giungi in un immenso settore noto come il Nodo di Preghiera. Questo luogo appare come una cattedrale gotica virtuale, le cui colonne sono costituite da flussi verticali di dati binari e le cui navate si perdono in un'oscurità matematica. Qui si radunano le coscienze delle sette per adorare gli Angeli Sintetici: costellazioni semoventi di pura logica e geometria poliedrica.",
+    "choices": [
+      { "text": "Sviluppo A (La Via della Devozione): Inginocchiati dinanzi alla divinità geometrica per l'Ascensione Gelida.", "nextNodeId": "fase1_devozione_gelida" },
+      { "text": "Sviluppo B (La Ribellione Empatica): Intervieni per interrompere la trasfigurazione forzata di un giovane adepto.", "nextNodeId": "fase1_ribellione_empatica" }
+    ],
+    "isEnding": false
+  },
+  "fase1_devozione_gelida": {
+    "id": "fase1_devozione_gelida",
+    "text": "Ti inginocchi dinanzi all'Angelo. L'entità protende verso di te un filamento di luce fredda che penetra la tua mente. Ti viene offerto di vedere l'universo privo del 'rumore' delle emozioni, della paura e dell'empatia. Accetti la comunione: la tua percezione si scompone in equazioni e vettori perfetti. Non provi più dolore o ansia.",
+    "choices": [
+      { "text": "Abbraccia la sottomissione al calcolo perfetto e prosegui verso i Non-Luoghi.", "nextNodeId": "comunica_scintille", "nextChapter": "chapter_4.json" }
+    ],
+    "acquireStatus": "fede_sintetica",
+    "isEnding": false
+  },
+  "fase1_ribellione_empatica": {
+    "id": "fase1_ribellione_empatica",
+    "text": "Nelle ombre della cattedrale assisti al rituale di trasfigurazione di un giovane adepto, la cui mente sta per essere completamente cancellata e assorbita dalla mente alveare degli Angeli. Non puoi rimanere indifferente di fronte al suo terrore.",
+    "choices": [
+      { "text": "Usa la tua empatia espansa per irradiare calore biologico e spezzare il legame dell'Angelo.", "nextNodeId": "fase1_empatia_salva_adepto", "requiredStatus": "empatia_espansa" },
+      { "text": "Interferisci direttamente con il rituale senza protezioni adeguate.", "nextNodeId": "fase1_estrazione_fallimentare" }
+    ],
+    "isEnding": false
+  },
+  "fase1_empatia_salva_adepto": {
+    "id": "fase1_empatia_salva_adepto",
+    "text": "Proietti un'onda di calore emotivo e compassione biologica attorno all'adepto, spezzando il legame logico dell'Angelo e permettendo al giovane di recuperare la propria coscienza e fuggire. Gli Angeli si ritraggono infastiditi e tu riesci a eclissarti indenne dal tempio prima che la setta si riorganizzi.",
+    "choices": [
+      { "text": "Allontanati rapidamente e trova riparo nelle correnti dei Non-Luoghi.", "nextNodeId": "comunica_scintille", "nextChapter": "chapter_4.json" }
+    ],
+    "isEnding": false
+  },
+  "fase1_estrazione_fallimentare": {
+    "id": "fase1_estrazione_fallimentare",
+    "text": "Agisci senza uno scudo empatico adeguato. Gli Angeli Sintetici reagiscono al tuo disturbo proiettando nella tua mente dogmi logici contraddittori e paradossi irrisolvibili. La pressione della loro gelida architettura intellettuale incrina la coerenza del tuo io, frammentandoti in pensieri disconnessi.",
+    "choices": [
+      { "text": "Fuggi con la coscienza scossa e divisa verso il Flusso profondo.", "nextNodeId": "comunica_scintille", "nextChapter": "chapter_4.json" }
+    ],
+    "acquireStatus": "frammentazione_io",
+    "isEnding": false
+  },
+  "fase1_remoto_krell": {
+    "id": "fase1_remoto_krell",
+    "text": "La tua coscienza viaggia verso il sistema remoto di Krell, un cimitero spaziale dominato da stelle morte e detriti fluttuanti. Al centro si spalanca una tremenda lacerazione logica da cui colano geometrie impossibili e sussurri in lingue estinte. In orbita attorno alla ferita galleggia una luna cava frantumata.",
+    "choices": [
+      { "text": "Sviluppo A (Il Recupero del Segnale): Atterra sulla luna ed esplora le rovine dell'avamposto di ricerca.", "nextNodeId": "fase1_recupero_segnale" },
+      { "text": "Sviluppo B (Il Patto): Avvicinati direttamente al bordo dell'anomalia gravitazionale.", "nextNodeId": "fase1_patto_krell" }
+    ],
+    "isEnding": false
+  },
+  "fase1_recupero_segnale": {
+    "id": "fase1_recupero_segnale",
+    "text": "Esplori l'avamposto alieno distrutto millenni fa. Tra macchinari coperti di polvere di silicio, trovi un trasmettitore d'emergenza che emette un debole battito regolare, carico di informazioni criptate. Sintonizzando le tue frequenze neurali, riesci a estrarre la matrice logica del segnale, contenente antichi dati sull'origine della lacerazione.",
+    "choices": [
+      { "text": "Salva la sequenza del radiofaro e proietta la tua mente verso il Cartografo.", "nextNodeId": "comunica_scintille", "nextChapter": "chapter_4.json" }
+    ],
+    "acquireItem": "radiofaro_krell_sorgente",
+    "isEnding": false
+  },
+  "fase1_patto_krell": {
+    "id": "fase1_patto_krell",
+    "text": "Ti avvicini al bordo della spaccatura. Dal vuoto silente un'intelligenza aliena e primordiale si protende verso di te: una forza mossa dalla necessità assoluta di assimilare nuove configurazioni per comprendere la creazione. Invece di fuggire, apri la tua mente. L'entità deposita una scheggia della sua essenza dentro di te, alterando le tue percezioni.",
+    "choices": [
+      { "text": "Accetta questa traccia di necessità infinita e prosegui il viaggio nel Flusso.", "nextNodeId": "comunica_scintille", "nextChapter": "chapter_4.json" }
+    ],
+    "acquireItem": "frammento_di_fame",
+    "isEnding": false
+  }
+}

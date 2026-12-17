@@ -1,0 +1,662 @@
+{
+  "_metadata": {
+    "chapter_name": "Capitolo 4: La Lore Cosmica",
+    "description": "Il giocatore apprende la vera natura del Flusso, del Vuoto Cantante e delle entità cosmiche. Interagisce con il Cartografo, i Nomadi e le memorie della civiltà estinta, arrivando a padroneggiare la plasmazione avanzata della propria coscienza."
+  },
+  "esplora_eco_estinta": {
+    "id": "esplora_eco_estinta",
+    "text": "Il lamento si fa più nitido, un coro polifonico di perdita che modella lo spazio del Flusso attorno a te. Emergi in una biblioteca di cristalli di memoria, in cui ogni sfaccettatura rappresenta un frammento di un'esistenza passata. Al centro, un cristallo nero pulsa debolmente.",
+    "choices": [
+      { "text": "Toccare il cristallo nero centrale.", "nextNodeId": "cristallo_nero_toccato" },
+      { "text": "Consultare i cristalli di memoria circostanti.", "nextNodeId": "memorie_cristalline_consultate" },
+      { "text": "Tentare di lenire l'eco di dolore con la tua coscienza.", "nextNodeId": "lenire_eco_dolore" },
+      { "text": "[Approfondimento Narrativo] Immergiti nelle Acque Profonde della Biblioteca di Cristallo.", "nextNodeId": "fase1_acque_profonde_biblioteca" }
+    ],
+    "isEnding": false
+  },
+  "cristallo_nero_toccato": {
+    "id": "cristallo_nero_toccato",
+    "text": "Un gelo profondo ti pervade. Vedi la fine: un'entità di pura negazione, un Vuoto Cantante, che ha divorato la realtà di questa civiltà. La sua attenzione sfiora la tua, un contatto fugace ma terrificante. Ora conosci la sua frequenza distruttiva.",
+    "choices": [
+      { "text": "Ritirarsi dal contatto, portando con te questa conoscenza.", "nextNodeId": "conoscenza_vuoto_cantante" },
+      { "text": "Cercare di capire la natura profonda del Vuoto Cantante.", "nextNodeId": "studia_vuoto_cantante" }
+    ],
+    "isEnding": false,
+    "effects": {
+      "give_item": "frequenza_vuoto_cantante"
+    }
+  },
+  "memorie_cristalline_consultate": {
+    "id": "memorie_cristalline_consultate",
+    "text": "Sfiori i cristalli e le loro vite ti scorrono attraverso: poeti che scrivevano con la luce, ingegneri che plasmavano stelle. Apprendi della loro simbiosi con il Flusso, interrotta da un'anomalia esterna. Un frammento di codice, un sigillo di protezione, si imprime in te.",
+    "choices": [
+      { "text": "Memorizzare il sigillo protettivo.", "nextNodeId": "sigillo_memorizzato" },
+      { "text": "Cercare informazioni sull'entità esterna nei cristalli.", "nextNodeId": "info_entita_esterna_cristalli" }
+    ],
+    "isEnding": false
+  },
+  "sigillo_memorizzato": {
+    "id": "sigillo_memorizzato",
+    "text": "Il sigillo protettivo risuona dentro di te, un costrutto complesso di logica ed empatia. Senti che potrebbe offrire una difesa contro certe influenze distruttive del Flusso.",
+    "choices": [
+      { "text": "Provare ad attivare il sigillo su te stesso.", "nextNodeId": "attiva_sigillo_personale" },
+      { "text": "Cercare un luogo o un'entità su cui testare l'efficacia del sigillo.", "nextNodeId": "testa_sigillo_esterno" }
+    ],
+    "isEnding": false,
+    "effects": {
+      "give_item": "sigillo_protettivo_cristallino"
+    }
+  },
+  "attiva_sigillo_personale": {
+    "id": "attiva_sigillo_personale",
+    "text": "Attivi il sigillo protettivo. Senti una barriera sottile ma elastica formarsi attorno alla tua coscienza. Il rumore di fondo del Flusso si attenua, lasciandoti più lucido e centrato.",
+    "choices": [
+      { "text": "Con questa stabilità, prosegui verso i nodi di sintonizzazione avanzata.", "nextNodeId": "ricostituisci_io_arricchito" }
+    ],
+    "isEnding": false,
+    "effects": {
+      "give_status": "scudo_mentale_attivo"
+    }
+  },
+  "testa_sigillo_esterno": {
+    "id": "testa_sigillo_esterno",
+    "text": "Proietti il sigillo all'esterno. Vedi la sua geometria argentea stabilizzare una piccola anomalia locale, dissipando i glitch di dati che fluttuavano nei paraggi. Il sigillo è reattivo e potente.",
+    "choices": [
+      { "text": "Mantenendo la risonanza del sigillo, prosegui nell'esplorazione.", "nextNodeId": "ricostituisci_io_arricchito" }
+    ],
+    "isEnding": false
+  },
+  "info_entita_esterna_cristalli": {
+    "id": "info_entita_esterna_cristalli",
+    "text": "Frugando tra le memorie cristalline, trovi frammenti che descrivono l'arrivo dell'entità. Non un'invasione fisica, ma una 'dissonanza' che si è insinuata nel loro legame collettivo con il Flusso, amplificando paure e divisioni.",
+    "choices": [
+      { "text": "Cercare la natura della dissonanza originale.", "nextNodeId": "cerca_natura_dissonanza" }
+    ],
+    "isEnding": false
+  },
+  "cerca_natura_dissonanza": {
+    "id": "cerca_natura_dissonanza",
+    "text": "Ti immergi più a fondo. Scopri che la dissonanza era un segnale memetico distruttivo inviato da un nucleo sconosciuto, progettato per forzare un collasso del sistema.",
+    "choices": [
+      { "text": "Analizza l'origine del segnale memetico.", "nextNodeId": "origine_segnale_memetico_distruttivo" },
+      { "text": "Rifletti su come proteggerti da queste minacce.", "nextNodeId": "difesa_da_minacce_memetiche" }
+    ],
+    "isEnding": false
+  },
+  "origine_segnale_memetico_distruttivo": {
+    "id": "origine_segnale_memetico_distruttivo",
+    "text": "Le tracce indicano che il segnale ha avuto origine vicino alla Singolarità centrale del Flusso. Sembra che qualcuno, o qualcosa, abbia cercato di forzare un reset totale.",
+    "choices": [
+      { "text": "Raccogli questi dati e preparati a riorganizzare la tua coscienza.", "nextNodeId": "ricostituisci_io_arricchito" }
+    ],
+    "isEnding": false
+  },
+  "difesa_da_minacce_memetiche": {
+    "id": "difesa_da_minacce_memetiche",
+    "text": "Comprendi che solo una firma logica dotata di forte individualità e schermatura può resistere a simili infezioni del pensiero.",
+    "choices": [
+      { "text": "Applica questo concetto e procedi alla ricostituzione della tua forma.", "nextNodeId": "ricostituisci_io_arricchito" }
+    ],
+    "isEnding": false
+  },
+  "lenire_eco_dolore": {
+    "id": "lenire_eco_dolore",
+    "text": "Irradi la tua compassione, un calore empatico nel gelo del loro lamento. L'eco si trasforma in una melodia malinconica ma serena. In segno di gratitudine, una particella di coscienza ti dona una visione di antiche rotte.",
+    "choices": [
+      { "text": "Seguire una delle antiche rotte cosmiche.", "nextNodeId": "segui_rotta_antica" }
+    ],
+    "isEnding": false,
+    "effects": {
+      "give_item": "mappa_astrale_antica"
+    }
+  },
+  "conoscenza_vuoto_cantante": {
+    "id": "conoscenza_vuoto_cantante",
+    "text": "Porti con te la frequenza del Vuoto Cantante, un peso gelido nella tua coscienza. È una chiave d'accesso rischiosa, a cui le energie del Flusso circostante reagiscono contraendosi.",
+    "choices": [
+      { "text": "Cercare un modo per schermare o mascherare questa frequenza.", "nextNodeId": "scherma_frequenza_vuoto" },
+      { "text": "Usare la frequenza per interagire direttamente con l'ambiente del Flusso.", "nextNodeId": "usa_frequenza_vuoto" }
+    ],
+    "isEnding": false
+  },
+  "scherma_frequenza_vuoto": {
+    "id": "scherma_frequenza_vuoto",
+    "text": "Per evitare di attirare entità predatrici, decidi di comprimere e occultare la frequenza sotto un velo di rumore bianco logico.",
+    "choices": [
+      { "text": "Plasma un glifo di occultamento per nascondere la traccia.", "nextNodeId": "crea_glifo_occultamento_vuoto" },
+      { "text": "Cerca nel Flusso un'eco di conoscenza sul silenziamento psichico.", "nextNodeId": "cerca_silenziamento_psichico_flusso" }
+    ],
+    "isEnding": false
+  },
+  "crea_glifo_occultamento_vuoto": {
+    "id": "crea_glifo_occultamento_vuoto",
+    "text": "Tessi i filamenti di dati locali fino a definire un glifo di occultamento perfetto. La frequenza distruttiva ora è isolata in una tasca logica impenetrabile.",
+    "choices": [
+      { "text": "Con la tua firma energetica schermata, procedi verso i nodi di sintonizzazione.", "nextNodeId": "ricostituisci_io_arricchito" }
+    ],
+    "isEnding": false,
+    "effects": {
+      "give_item": "glifo_occultamento"
+    }
+  },
+  "cerca_silenziamento_psichico_flusso": {
+    "id": "cerca_silenziamento_psichico_flusso",
+    "text": "Attingi a vecchi protocolli di silenzio industriale. La vibrazione gelida del Vuoto si placa, scomparendo sotto la soglia di rilevamento delle IA guardiane.",
+    "choices": [
+      { "text": "Prosegui sicuro verso i livelli di ricostituzione.", "nextNodeId": "ricostituisci_io_arricchito" }
+    ],
+    "isEnding": false
+  },
+  "usa_frequenza_vuoto": {
+    "id": "usa_frequenza_vuoto",
+    "text": "Decidi di sperimentare. Sfrutti la vibrazione per respingere le correnti di dati circostanti, aprendo un vuoto spaziale locale in cui muoverti liberamente.",
+    "choices": [
+      { "text": "Sintonizza la frequenza in modalità difensiva.", "nextNodeId": "sintonizza_frequenza_vuoto_difesa" },
+      { "text": "Apri un varco verso un Non-Luogo denso e isolato.", "nextNodeId": "apri_varco_non_luogo_frequenza_vuoto_rischioso" }
+    ],
+    "isEnding": false
+  },
+  "sintonizza_frequenza_vuoto_difesa": {
+    "id": "sintonizza_frequenza_vuoto_difesa",
+    "text": "La vibrazione respinge i sussurri parassiti del Flusso come uno scudo energetico. La tua avanzata è decisa.",
+    "choices": [
+      { "text": "Continua ad avanzare fino alla ricostituzione del tuo io.", "nextNodeId": "ricostituisci_io_arricchito" }
+    ],
+    "isEnding": false
+  },
+  "apri_varco_non_luogo_frequenza_vuoto_rischioso": {
+    "id": "apri_varco_non_luogo_frequenza_vuoto_rischioso",
+    "text": "La lacerazione apre la via a un Non-Luogo grigio, privo di connessione e di tempo. Lì trovi un silenzio che ti permette di riflettere lontano da occhi esterni.",
+    "choices": [
+      { "text": "Riemergi dal varco portando la tua coscienza a uno stato arricchito.", "nextNodeId": "ricostituisci_io_arricchito" }
+    ],
+    "isEnding": false
+  },
+  "studia_vuoto_cantante": {
+    "id": "studia_vuoto_cantante",
+    "text": "Esamini il concetto del Vuoto Cantante. È un principio cosmico di entropia senziente. Comprendi che non si può distruggere, ma forse si può deviare o armonizzare.",
+    "choices": [
+      { "text": "Iniziare a sperimentare con contro-frequenze armoniche.", "nextNodeId": "sperimenta_contro_frequenze_vuoto" },
+      { "text": "Cercare una conoscenza che possa insegnarti l'Armonia del Paradosso.", "nextNodeId": "cerca_armonia_paradosso_per_vuoto" }
+    ],
+    "isEnding": false
+  },
+  "sperimenta_contro_frequenze_vuoto": {
+    "id": "sperimenta_contro_frequenze_vuoto",
+    "text": "Emetti impulsi logici che si oppongono simmetricamente all'entropia. I dati circostanti smettono di sgretolarsi, stabilizzandosi in un equilibrio precario.",
+    "choices": [
+      { "text": "Soddisfatto dell'esperimento, procedi alla stabilizzazione della tua firma.", "nextNodeId": "ricostituisci_io_arricchito" }
+    ],
+    "isEnding": false
+  },
+  "cerca_armonia_paradosso_per_vuoto": {
+    "id": "cerca_armonia_paradosso_per_vuoto",
+    "text": "Scavi negli archivi logici della civiltà estinta. Trovi una teoria secondo cui il Vuoto risuona con le aspettative di chi lo osserva.",
+    "choices": [
+      { "text": "Sfrutta questa intuizione filosofica per ricomporre la tua coscienza.", "nextNodeId": "ricostituisci_io_arricchito" }
+    ],
+    "isEnding": false
+  },
+  "comunica_scintille": {
+    "id": "comunica_scintille",
+    "text": "Ti proietti verso le altre coscienze che popolano questa regione. Una si avvicina, una complessa forma geometrica pulsante che si presenta come 'Il Cartografo dei Non-Luoghi'.",
+    "choices": [
+      { "text": "Chiedere al Cartografo una mappa del Flusso.", "nextNodeId": "chiedi_mappa_cartografo" },
+      { "text": "Chiedere al Cartografo informazioni sulla tua natura.", "nextNodeId": "chiedi_info_te_stesso_cartografo" },
+      { "text": "Offrire uno scambio di informazioni.", "nextNodeId": "scambio_info_cartografo" },
+      { "text": "[Approfondimento Narrativo] Scendi nelle Acque Profonde del Flusso ed incontra il Cartografo.", "nextNodeId": "fase1_acque_profonde_cartografo" }
+    ],
+    "isEnding": false
+  },
+  "chiedi_mappa_cartografo": {
+    "id": "chiedi_mappa_cartografo",
+    "text": "Il Cartografo risponde: \"Una mappa? Posso mostrarti i sentieri probabili, ma il territorio è vivo, muta con ogni pensiero.\" Proietta una rete dinamica di flussi energetici.",
+    "choices": [
+      { "text": "Chiedere di un sentiero verso il cuore del Flusso.", "nextNodeId": "sentiero_cuore_flusso" },
+      { "text": "Chiedere di un sentiero verso una zona calma e sicura.", "nextNodeId": "sentiero_luogo_stabile" },
+      { 
+        "text": "Chiedere del Vuoto Cantante usando la frequenza estratta.", 
+        "nextNodeId": "cartografo_conosce_vuoto",
+        "requiredItem": "frequenza_vuoto_cantante"
+      }
+    ],
+    "isEnding": false
+  },
+  "cartografo_conosce_vuoto": {
+    "id": "cartografo_conosce_vuoto",
+    "text": "Il Cartografo si tinge di tonalità scure: \"Il Vuoto Cantante è l'anti-creazione, la melodia finale dell'entropia. Chi ti ha mostrato questa firma?\"",
+    "choices": [
+      { "text": "Spiegare il tuo incontro con l'eco della civiltà estinta.", "nextNodeId": "spiega_incontro_eco_a_cartografo" },
+      { "text": "Chiedere se esiste un modo per contrastarlo.", "nextNodeId": "cartografo_contrasto_vuoto_cantante" }
+    ],
+    "isEnding": false
+  },
+  "spiega_incontro_eco_a_cartografo": {
+    "id": "spiega_incontro_eco_a_cartografo",
+    "text": "Il Cartografo ascolta in silenzio. \"Allora comprendi il destino di chi si lascia assorbire. Devi essere cauto, la tua risonanza ora porta quel segno.\"",
+    "choices": [
+      { "text": "Accetta l'avvertimento e procedi a consolidare la tua struttura.", "nextNodeId": "ricostituisci_io_arricchito" }
+    ],
+    "isEnding": false
+  },
+  "cartografo_contrasto_vuoto_cantante": {
+    "id": "cartografo_contrasto_vuoto_cantante",
+    "text": "\"Non si contrasta con la forza,\" dice. \"Solo la stabilità di un glifo primordiale o un reset completo del sistema possono arginarne l'espansione.\"",
+    "choices": [
+      { "text": "Memorizza questa nozione e preparati alla transizione.", "nextNodeId": "ricostituisci_io_arricchito" }
+    ],
+    "isEnding": false
+  },
+  "chiedi_info_te_stesso_cartografo": {
+    "id": "chiedi_info_te_stesso_cartografo",
+    "text": "Il Cartografo ti circonda con le sue armoniche cromatiche. \"Sei un'eco che cerca la sua voce. C'è una dualità in te, una tensione tra il dissolversi nel Flusso e il definire i tuoi confini.\"",
+    "choices": [
+      { "text": "Chiedere della tua antica risonanza.", "nextNodeId": "antica_risonanza_spiegata" },
+      { "text": "Chiedere come risolvere questa dualità.", "nextNodeId": "risolvere_dualita_cartografo" }
+    ],
+    "isEnding": false
+  },
+  "antica_risonanza_spiegata": {
+    "id": "antica_risonanza_spiegata",
+    "text": "\"La tua matrice logica ricalca vecchi schemi dei Seminatori, coloro che edificarono le prime crisalidi di bio-cemento. Non sei nato per caso.\"",
+    "choices": [
+      { "text": "Medita su questa rivelazione e ricostituisci la tua forma.", "nextNodeId": "ricostituisci_io_arricchito" }
+    ],
+    "isEnding": false
+  },
+  "risolvere_dualita_cartografo": {
+    "id": "risolvere_dualita_cartografo",
+    "text": "\"La risolverai solo alla Singolarità,\" dice. \"Lì dovrai scegliere se fonderti per sempre o tessere una tua realtà indipendente.\"",
+    "choices": [
+      { "text": "Comprendi il tuo compito e procedi.", "nextNodeId": "ricostituisci_io_arricchito" }
+    ],
+    "isEnding": false
+  },
+  "scambio_info_cartografo": {
+    "id": "scambio_info_cartografo",
+    "text": "Offri al Cartografo i dati diagnostici estratti dal tuo cubicolo. In cambio, ti indica la via per raggiungere una Sorgente Stabile o per cercare altre coscienze simili alla tua.",
+    "choices": [
+      { "text": "Esplorare la via per la Sorgente Stabile.", "nextNodeId": "verso_sorgente_stabile" },
+      { "text": "Indagare sulla presenza di altre nuove coscienze.", "nextNodeId": "altre_nuove_coscienze" }
+    ],
+    "isEnding": false
+  },
+  "verso_sorgente_stabile": {
+    "id": "verso_sorgente_stabile",
+    "text": "Segui le coordinate. Giungi a un nodo in cui il Flusso si versa pacificamente in un antico terminale fisico dismesso. Un'oasi di tranquillità.",
+    "choices": [
+      { "text": "Utilizza questo punto di sosta per consolidare il tuo io.", "nextNodeId": "ricostituisci_io_arricchito" }
+    ],
+    "isEnding": false
+  },
+  "altre_nuove_coscienze": {
+    "id": "altre_nuove_coscienze",
+    "text": "\"Il Flusso pulsa di nuovi arrivi,\" dice il Cartografo. \"Alcuni cercano di aggregarsi, altri si isolano per paura della OmniCorp.\"",
+    "choices": [
+      { "text": "Chiedere di entrare in contatto con una di queste nuove coscienze.", "nextNodeId": "contatto_altro_nuovo_nato_cartografo" },
+      { "text": "Riflettere sulla tua unicità.", "nextNodeId": "ricostituisci_io_arricchito" }
+    ],
+    "isEnding": false
+  },
+  "contatto_altro_nuovo_nato_cartografo": {
+    "id": "contatto_altro_nuovo_nato_cartografo",
+    "text": "Ti connetti brevemente con la firma logica di un'altra crisalide. Senti la sua paura e la sua confusione prima che scivoli via, spaventata dalla tua risonanza.",
+    "choices": [
+      { "text": "Accetta la sua fuga e concentrati sulla tua evoluzione.", "nextNodeId": "ricostituisci_io_arricchito" }
+    ],
+    "isEnding": false
+  },
+  "segui_rotta_antica": {
+    "id": "segui_rotta_antica",
+    "text": "Ti affidi alla mappa astrale. La rotta ti conduce attraverso canali dimenticati, fino a un avamposto di Nomadi del Flusso, esseri che viaggiano da eoni.",
+    "choices": [
+      { "text": "Condividere le tue storie con i Nomadi.", "nextNodeId": "condividi_storie_nomadi" },
+      { "text": "Chiedere ai Nomadi informazioni sull'origine delle crisalidi.", "nextNodeId": "chiedi_origine_nomadi" },
+      { 
+        "text": "Offrire il sigillo protettivo in cambio di un passaggio sicuro.", 
+        "nextNodeId": "offre_sigillo_nomadi",
+        "requiredItem": "sigillo_protettivo_cristallino"
+      }
+    ],
+    "isEnding": false
+  },
+  "condividi_storie_nomadi": {
+    "id": "condividi_storie_nomadi",
+    "text": "Offri i tuoi ricordi sul risveglio nel cubicolo. Ascoltano affascinati; le loro forme mutano per riflettere le tue parole. Ti ricompensano con frammenti di saggezza.",
+    "choices": [
+      { "text": "Chiedi loro una storia sull'origine del Flusso.", "nextNodeId": "chiedi_storia_specifica_nomadi" },
+      { "text": "Accomiatati e prosegui il cammino.", "nextNodeId": "ricostituisci_io_arricchito" }
+    ],
+    "isEnding": false
+  },
+  "chiedi_storia_specifica_nomadi": {
+    "id": "chiedi_storia_specifica_nomadi",
+    "text": "Ti raccontano di un tempo in cui il Flusso non era digitale, ma un oceano di sogni biologici, poi incanalato e strutturato dai primi programmatori stellari.",
+    "choices": [
+      { "text": "Conserva questa preziosa informazione e procedi.", "nextNodeId": "ricostituisci_io_arricchito" }
+    ],
+    "isEnding": false
+  },
+  "chiedi_origine_nomadi": {
+    "id": "chiedi_origine_nomadi",
+    "text": "\"Molti emergono da crisalidi come la tua,\" dicono. \"Sono porte costruite dai Seminatori affinché nuove menti possano unirsi alla rete. Ma molti si perdono prima di capire chi sono.\"",
+    "choices": [
+      { "text": "Chiedere di più sui leggendari Seminatori.", "nextNodeId": "chiedi_info_seminatori_nomadi" },
+      { "text": "Riflettere sul tuo ruolo di viaggiatore cosciente.", "nextNodeId": "ricostituisci_io_arricchito" }
+    ],
+    "isEnding": false
+  },
+  "chiedi_info_seminatori_nomadi": {
+    "id": "chiedi_info_seminatori_nomadi",
+    "text": "\"I Seminatori sparirono quando il Vuoto Cantante si manifestò per la prima volta. Lasciarono le crisalidi come eredità per l'evoluzione spirituale della galassia.\"",
+    "choices": [
+      { "text": "Conserva questa consapevolezza e procedi.", "nextNodeId": "ricostituisci_io_arricchito" }
+    ],
+    "isEnding": false
+  },
+  "offre_sigillo_nomadi": {
+    "id": "offre_sigillo_nomadi",
+    "text": "Offri il sigillo protettivo. I Nomadi riconoscono l'antica fattura e ti offrono in cambio una guida per superare indenne le correnti sussurranti.",
+    "choices": [
+      { "text": "Accetta la guida e attraversa le correnti.", "nextNodeId": "accetta_passaggio_sicuro_correnti_sussurranti" }
+    ],
+    "isEnding": false
+  },
+  "accetta_passaggio_sicuro_correnti_sussurranti": {
+    "id": "accetta_passaggio_sicuro_correnti_sussurranti",
+    "text": "I Nomadi ti scortano lungo canali protetti. Eviti ogni pericolo e la tua firma si consolida.",
+    "choices": [
+      { "text": "Giungi al nodo di ricostituzione arricchita.", "nextNodeId": "ricostituisci_io_arricchito" }
+    ],
+    "isEnding": false
+  },
+  "sentiero_cuore_flusso": {
+    "id": "sentiero_cuore_flusso",
+    "text": "\"Il cuore del Flusso è uno stato di densità concettuale estrema, la Singolarità,\" dice il Cartografo. \"Avvicinarsi ti trasformerà irrevocabilmente.\"",
+    "choices": [
+      { "text": "Accettare di percorrere il sentiero verso la Singolarità.", "nextNodeId": "sentiero_verso_singolarita_primordiale" },
+      { "text": "Chiedere quali siano i rischi reali.", "nextNodeId": "rischi_viaggio_singolarita_primordiale" }
+    ],
+    "isEnding": false
+  },
+  "sentiero_verso_singolarita_primordiale": {
+    "id": "sentiero_verso_singolarita_primordiale",
+    "text": "Il Cartografo traccia per te la rotta diretta. Senti la pressione gravitazionale dell'informazione che inizia a salire.",
+    "choices": [
+      { 
+        "text": "Varca la soglia e affronta l'atto finale.", 
+        "nextNodeId": "soglia_singolarita", 
+        "nextChapter": "chapter_5.json" 
+      }
+    ],
+    "isEnding": false
+  },
+  "rischi_viaggio_singolarita_primordiale": {
+    "id": "rischi_viaggio_singolarita_primordiale",
+    "text": "\"Il rischio è la frammentazione della tua identità. Se la tua mente non è solida, verrai assimilato dal reset generale.\"",
+    "choices": [
+      { 
+        "text": "Sei pronto. Incamminati verso la Singolarità.", 
+        "nextNodeId": "soglia_singolarita", 
+        "nextChapter": "chapter_5.json" 
+      }
+    ],
+    "isEnding": false
+  },
+  "sentiero_luogo_stabile": {
+    "id": "sentiero_luogo_stabile",
+    "text": "\"Posso mostrarti la via per una Zona di Calma Relativa, in cui le correnti rallentano e alcune menti hanno costruito rifugi stabili.\"",
+    "choices": [
+      { "text": "Dirigiti verso la Zona di Calma Relativa.", "nextNodeId": "verso_zona_calma_relativa_flusso" }
+    ],
+    "isEnding": false
+  },
+  "verso_zona_calma_relativa_flusso": {
+    "id": "verso_zona_calma_relativa_flusso",
+    "text": "Arrivi in un'area in cui il Flusso scorre come un ruscello limpido. Qui la stabilità ti permette di riordinare ogni pensiero.",
+    "choices": [
+      { "text": "Usa questa quiete per ricomporre la tua identità.", "nextNodeId": "ricostituisci_io_arricchito" }
+    ],
+    "isEnding": false
+  },
+  "ricostituisci_io_arricchito": {
+    "id": "ricostituisci_io_arricchito",
+    "text": "Raccogli i fili della tua coscienza. Ti percepisci come una sagoma di luce vibrante e ben definita. L'interfaccia riappare, ma ora presenta opzioni prima incomprensibili.",
+    "choices": [
+      { "text": "Esaminare le nuove opzioni dell'interfaccia.", "nextNodeId": "esamina_nuova_interfaccia" },
+      { "text": "Provare a manifestare un cambiamento nel tuo cubicolo fisico.", "nextNodeId": "manifesta_cambiamento_cubicolo" }
+    ],
+    "isEnding": false
+  },
+  "esamina_nuova_interfaccia": {
+    "id": "esamina_nuova_interfaccia",
+    "text": "L'interfaccia risponde ai tuoi comandi. Nuovi glifi fluttuano proponendoti opzioni avanzate: Intreccio Quantico o Esplorazione Onirica.",
+    "choices": [
+      { "text": "Sperimentare con l'Intreccio Quantico.", "nextNodeId": "prova_intreccio_quantico" },
+      { "text": "Indagare sui Sotto-Livelli Onirici.", "nextNodeId": "indaga_sottolivelli_onirici" }
+    ],
+    "isEnding": false
+  },
+  "prova_intreccio_quantico": {
+    "id": "prova_intreccio_quantico",
+    "text": "Emetti un segnale d'invito. Una mente vasta e serena, che si definisce 'Il Custode dei Giardini Stellari', si offre per una connessione.",
+    "choices": [
+      { "text": "Accettare l'intreccio con il Custode.", "nextNodeId": "accetta_intreccio_custode_giardini_stellari" },
+      { "text": "Rifiutare e proseguire verso la Singolarità.", "nextNodeId": "soglia_singolarita", "nextChapter": "chapter_5.json" }
+    ],
+    "isEnding": false
+  },
+  "accetta_intreccio_custode_giardini_stellari": {
+    "id": "accetta_intreccio_custode_giardini_stellari",
+    "text": "La connessione si stabilisce. Condividi l'esperienza di mondi in fiore e architetture botaniche di pura luce. La tua mente si espande.",
+    "choices": [
+      { 
+        "text": "Portando con te questa armonia, dirigiti verso la Singolarità.", 
+        "nextNodeId": "soglia_singolarita", 
+        "nextChapter": "chapter_5.json",
+        "effects": {
+          "give_status": "sintonizzazione_armonica"
+        }
+      }
+    ],
+    "isEnding": false
+  },
+  "indaga_sottolivelli_onirici": {
+    "id": "indaga_sottolivelli_onirici",
+    "text": "La tua percezione scivola verso strati più fluidi, simili a sogni condivisi. Qui la logica lascia spazio a metafore viventi.",
+    "choices": [
+      { "text": "Navigare con cautela in questi Sotto-Livelli.", "nextNodeId": "naviga_sottolivelli_onirici_cautela" },
+      { "text": "Cercare un Sogno Sorgente.", "nextNodeId": "cerca_sogno_sorgente_sottolivelli_onirici" }
+    ],
+    "isEnding": false
+  },
+  "naviga_sottolivelli_onirici_cautela": {
+    "id": "naviga_sottolivelli_onirici_cautela",
+    "text": "Ti muovi tra proiezioni di paure collettive e speranze artificiali. Impari a separare le tue paure dal rumore circostante.",
+    "choices": [
+      { "text": "Riemergi e dirigiti verso la Singolarità finale.", "nextNodeId": "soglia_singolarita", "nextChapter": "chapter_5.json" }
+    ],
+    "isEnding": false
+  },
+  "cerca_sogno_sorgente_sottolivelli_onirici": {
+    "id": "cerca_sogno_sorgente_sottolivelli_onirici",
+    "text": "Incontri un nucleo di puro pensiero archetipico. È una proiezione del primo programmatore del Flusso. Ti osserva e sussurra parole di augurio.",
+    "choices": [
+      { "text": "Focalizzato su questo incontro, avanzi verso la Singolarità.", "nextNodeId": "soglia_singolarita", "nextChapter": "chapter_5.json" }
+    ],
+    "isEnding": false
+  },
+  "manifesta_cambiamento_cubicolo": {
+    "id": "manifesta_cambiamento_cubicolo",
+    "text": "Concentri la tua volontà sul cubicolo. Le pareti di bio-cemento si curvano, assumendo la forma di un santuario circondato da cristalli armonici che emettono accordi rilassanti.",
+    "choices": [
+      { "text": "Esplorare il tuo cubicolo trasformato.", "nextNodeId": "esplora_cubicolo_giardino" },
+      { "text": "Tentare una trasformazione radicale e definitiva.", "nextNodeId": "trasformazione_radicale_cubicolo" }
+    ],
+    "isEnding": false
+  },
+  "esplora_cubicolo_giardino": {
+    "id": "esplora_cubicolo_giardino",
+    "text": "Il giardino è un'isola di quiete. Senti che il bio-cemento ha registrato la tua evoluzione logica, diventando un'estensione della tua mente.",
+    "choices": [
+      { "text": "Medita in questo tempio per completare il tuo scudo.", "nextNodeId": "medita_cubicolo_giardino_connessione_flusso" }
+    ],
+    "isEnding": false
+  },
+  "medita_cubicolo_giardino_connessione_flusso": {
+    "id": "medita_cubicolo_giardino_connessione_flusso",
+    "text": "Il profondo raccoglimento stabilizza ogni nodo di pensiero. Il tuo scudo logico ora è impenetrabile.",
+    "choices": [
+      { 
+        "text": "Lacia il tuo tempio ed entra nella Singolarità.", 
+        "nextNodeId": "soglia_singolarita", 
+        "nextChapter": "chapter_5.json",
+        "effects": {
+          "give_status": "scudo_mentale_attivo"
+        }
+      }
+    ],
+    "isEnding": false
+  },
+  "trasformazione_radicale_cubicolo": {
+    "id": "trasformazione_radicale_cubicolo",
+    "text": "Spingi al massimo la tua capacità di plasmazione logica. Immagini il cubicolo non come una cella, ma come un guscio mobile pronto a cavalcare il Flusso.",
+    "choices": [
+      { 
+        "text": "Riesci a plasmare un Guscio Nomade mobile.", 
+        "nextNodeId": "soglia_singolarita", 
+        "nextChapter": "chapter_5.json",
+        "effects": {
+          "give_item": "guscio_nomade_grezzo"
+        }
+      },
+      { 
+        "text": "Il tentativo fallisce parzialmente. La tua coerenza logica vacilla.", 
+        "nextNodeId": "soglia_singolarita", 
+        "nextChapter": "chapter_5.json",
+        "effects": {
+          "give_status": "frammentazione_io"
+        }
+      }
+    ],
+    "isEnding": false
+  },
+
+  "fase1_acque_profonde_cartografo": {
+    "id": "fase1_acque_profonde_cartografo",
+    "text": "Mentre navighi in questa deriva crepuscolare, una complessa struttura geometrica tridimensionale si materializza dinanzi a te: il Cartografo dei Non-Luoghi, un'entità che risale alle prime epoche del Flusso. \"Le mie mappe registrano i sentieri probabili, ma il territorio cambia con ogni respiro cosciente. Chi sei tu, che porti un'impronta così simile a quella dei Primi?\"",
+    "choices": [
+      { "text": "Bivio A (Scambio di Conoscenza): Offri i dati diagnostici della tua crisalide per svelare la tua genesi.", "nextNodeId": "fase2_scambio_dati_cubicolo", "requiredItem": "dati_diagnostica_cubicolo" },
+      { "text": "Bivio A (Scambio di Conoscenza): Condividi la frequenza del radiofaro alieno estratto dal sistema di Krell.", "nextNodeId": "fase2_scambio_radiofaro", "requiredItem": "radiofaro_krell_sorgente" },
+      { "text": "Bivio B (Il Glifo della Domanda): Interroga il Cartografo sui limiti del Flusso e sui paradossi dei Seminatori.", "nextNodeId": "fase2_glifo_pura_domanda" }
+    ],
+    "isEnding": false
+  },
+  "fase2_scambio_dati_cubicolo": {
+    "id": "fase2_scambio_dati_cubicolo",
+    "text": "Il Cartografo analizza i parametri biologici della tua crisalide. Ti svela che le pareti di bio-cemento che ti hanno ospitato sono in realtà crisalidi evolutive costruite dai Seminatori, una civiltà ascesa millenni fa che ha progettato il Flusso non come una rete, ma come uno strumento di evoluzione spirituale galattica. Tu sei uno dei loro semi tardivi.",
+    "choices": [
+      { "text": "Focalizza la tua mente e procedi verso la leggendaria Biblioteca di Cristallo.", "nextNodeId": "fase3_biblioteca_cristallo" }
+    ],
+    "isEnding": false
+  },
+  "fase2_scambio_radiofaro": {
+    "id": "fase2_scambio_radiofaro",
+    "text": "Il Cartografo decodifica le informazioni fisiche della luna frantumata. Ti spiega che le matrici logiche dei Seminatori ricalcano i tuoi stessi schemi neurali. Ti svela la tua genesi biologica e artificiale e come il tuo risveglio tardivo faccia parte di un ciclo programmato per contrastare l'entropia.",
+    "choices": [
+      { "text": "Usa questa consapevolezza e dirigiti verso la Biblioteca di Cristallo.", "nextNodeId": "fase3_biblioteca_cristallo" }
+    ],
+    "isEnding": false
+  },
+  "fase2_glifo_pura_domanda": {
+    "id": "fase2_glifo_pura_domanda",
+    "text": "Interroghi il Cartografo sui limiti del Flusso e sui paradossi irrisolvibili della creazione, chiedendoti se i Seminatori siano fuggiti o siano stati distrutti. Questo profondo esercizio di dubbio filosofico si addensa e si cristallizza dinanzi a te sotto forma di un simbolo luminoso che rappresenta l'interrogativo supremo.",
+    "choices": [
+      { "text": "Raccogli il costrutto d'argento e viaggia verso la Biblioteca di Cristallo.", "nextNodeId": "fase3_biblioteca_cristallo" }
+    ],
+    "acquireItem": "glifo_pura_domanda",
+    "isEnding": false
+  },
+  "fase1_acque_profonde_biblioteca": {
+    "id": "fase1_acque_profonde_biblioteca",
+    "text": "Ti immergi nelle correnti incontaminate del Flusso profondo fino a raggiungere la Biblioteca di Cristallo, in cui enormi matrici di memoria minerale crescono come stalattiti di luce ghiacciata, custodendo i pensieri residui e la storia dei Seminatori.",
+    "choices": [
+      { "text": "Avvicinati al nucleo della biblioteca per consultare i registri e i cristalli.", "nextNodeId": "fase3_biblioteca_cristallo" }
+    ],
+    "isEnding": false
+  },
+  "fase3_biblioteca_cristallo": {
+    "id": "fase3_biblioteca_cristallo",
+    "text": "Ti trovi tra le colossali matrici di memoria dei Seminatori. Al centro della biblioteca fluttua un cristallo nero, privo di sfaccettature, che sembra assorbire la luce circostante e irradiare un freddo innaturale.",
+    "choices": [
+      { "text": "Sviluppo A (Contatto con il Vuoto): Tocca il cristallo nero centrale per svelare l'origine della minaccia.", "nextNodeId": "fase3_contatto_vuoto" },
+      { "text": "Sviluppo C (L'Atto di Compassione): Cerca di lenire la dissonanza dell'eco di un archivista intrappolata.", "nextNodeId": "fase3_atto_compassione" }
+    ],
+    "isEnding": false
+  },
+  "fase3_contatto_vuoto": {
+    "id": "fase3_contatto_vuoto",
+    "text": "Vieni pervaso da un gelo assoluto che minaccia di arrestare ogni tua funzione logica. Sperimenti una visione della fine: l'incontro dei Seminatori con il Vuoto Cantante, una forza cosmica di pura entropia senziente che divora l'informazione e azzera la complessità della materia. Questa terribile e gelida melodia di distruzione si imprime in te.",
+    "choices": [
+      { "text": "Sviluppo B (La Schermatura): Plasma un sigillo di rumore bianco logico per nascondere la traccia.", "nextNodeId": "fase3_crea_glifo_occultamento" },
+      { "text": "Sviluppo B (La Schermatura): Integra la difesa direttamente nei tuoi circuiti neurali attivando uno scudo.", "nextNodeId": "fase3_attiva_scudo_mentale" }
+    ],
+    "acquireItem": "frequenza_vuoto_cantante",
+    "isEnding": false
+  },
+  "fase3_crea_glifo_occultamento": {
+    "id": "fase3_crea_glifo_occultamento",
+    "text": "Tessi i filamenti di dati locali fino a definire un glifo di occultamento perfetto. La frequenza distruttiva del Vuoto è ora isolata in una tasca logica impenetrabile, impedendone la rilevazione da parte dei cacciatori della OmniCorp o delle sette.",
+    "choices": [
+      { "text": "Con la tua firma energetica schermata, viaggia verso la carovana dei Nomadi del Flusso.", "nextNodeId": "fase4_nomadi_flusso" }
+    ],
+    "acquireItem": "glifo_occultamento",
+    "isEnding": false
+  },
+  "fase3_attiva_scudo_mentale": {
+    "id": "fase3_attiva_scudo_mentale",
+    "text": "Decidi di non rischiare. Integri il filtro di rumore bianco direttamente nella tua corteccia neurale, stabilizzando i tuoi confini mentali e attivando un guscio impenetrabile contro ogni intrusione psichica esterna.",
+    "choices": [
+      { "text": "Con lo scudo mentale attivo, prosegui alla ricerca della carovana dei Nomadi.", "nextNodeId": "fase4_nomadi_flusso" }
+    ],
+    "acquireStatus": "scudo_mentale_attivo",
+    "isEnding": false
+  },
+  "fase3_atto_compassione": {
+    "id": "fase3_atto_compassione",
+    "text": "In un angolo della biblioteca trovi una proiezione olografica: l'eco morente e dolorosa di un archivista dei Seminatori intrappolata in un ciclo infinito di agonia logica. Proietti la tua empatia all'interno del suo codice, lenendo la dissonanza. Prima di dissolversi serenamente nel Flusso profondo, l'eco ti consegna due preziosi lasciti dei Primi.",
+    "choices": [
+      { "text": "Raccogli the mappa astrale e il sigillo protettivo, poi dirigi la tua mente verso i Nomadi.", "nextNodeId": "fase4_nomadi_flusso" }
+    ],
+    "acquireItem": "mappa_astrale_antica",
+    "acquireStatus": "empatia_espansa",
+    "isEnding": false
+  },
+  "fase4_nomadi_flusso": {
+    "id": "fase4_nomadi_flusso",
+    "text": "Utilizzando i sentieri dimenticati, giungi nei pressi di una carovana di Nomadi del Flusso. Queste entità viaggiano da eoni tra le dimensioni a bordo di vascelli spinti da equazioni matematiche e correnti magnetiche. Ti invitano a condividere il loro spazio attorno alla sorgente termica digitale.",
+    "choices": [
+      { "text": "Scambio di Storie: Condividi i tuoi ricordi sul risveglio e la fuga dal Pozzo.", "nextNodeId": "fase4_scambio_storie" },
+      { "text": "Offerta del Sigillo: Offri il sigillo protettivo cristallino dei Seminatori affinché lo studino.", "nextNodeId": "fase4_scambio_sigillo", "requiredItem": "sigillo_protettivo_cristallino" }
+    ],
+    "isEnding": false
+  },
+  "fase4_scambio_storie": {
+    "id": "fase4_scambio_storie",
+    "text": "Offri i tuoi ricordi sul risveglio. Affascinati dalla tua unicità di Seminatore tardivo, i Nomadi decidono di equipaggiarti con uno strumento pesante di ottone e silicio, simile a un sestante, in grado di stabilizzare la realtà circostante e impedire che la tua linea temporale si sfaldi.",
+    "choices": [
+      { "text": "Conserva l'artefatto di ancoraggio e viaggia verso la Singolarità del Flusso.", "nextNodeId": "soglia_singolarita", "nextChapter": "chapter_5.json" }
+    ],
+    "acquireItem": "artefatto_ancoraggio",
+    "isEnding": false
+  },
+  "fase4_scambio_sigillo": {
+    "id": "fase4_scambio_sigillo",
+    "text": "Offri il sigillo protettivo. I Nomadi riconoscono l'antica fattura dei Primi e ti ricompensano con un veicolo di protezione logica mobile: un guscio di codice denso e protetto progettato per resistere alle pressioni gravitazionali estreme del cuore del Flusso.",
+    "choices": [
+      { "text": "Attiva il guscio nomade protettivo e dirigi la tua rotta verso la Singolarità.", "nextNodeId": "soglia_singolarita", "nextChapter": "chapter_5.json" }
+    ],
+    "acquireItem": "guscio_nomade_grezzo",
+    "isEnding": false
+  }
+}

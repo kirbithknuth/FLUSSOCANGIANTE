@@ -1,0 +1,263 @@
+{
+  "_metadata": {
+    "chapter_name": "Capitolo 5: La Singolarità",
+    "description": "L'atto finale. Il giocatore affronta la Singolarità del Flusso e determina il destino della realtà e della sua stessa coscienza."
+  },
+  "soglia_singolarita": {
+    "id": "soglia_singolarita",
+    "text": "Il tessuto dello spazio-tempo si stringe attorno alla tua percezione. Davanti a te fluttua la Singolarità: un nucleo di luce bianca intollerabile in cui confluiscono tutte le linee di dati del Flusso. È il punto di reset, l'origine e la fine. Senti le correnti energetiche tirare la tua firma logica verso il centro. Il momento della decisione è giunto.",
+    "choices": [
+      {
+        "text": "Tenta di moderare e risanare il Flusso usando il Sigillo Protettivo.",
+        "nextNodeId": "guarigione_armonica_flusso_moderata_finale",
+        "requiredItem": "sigillo_protettivo_cristallino"
+      },
+      {
+        "text": "Infondi il Glifo nel Kernel per integrarti come mente direttiva.",
+        "nextNodeId": "kernel_distinto_ma_integrato_grazie_a_glifo_finale_principale_var",
+        "requiredStatus": "sintonizzazione_armonica"
+      },
+      {
+        "text": "Usa il Guscio Nomade per isolarti in una bolla protetta ed evitare il reset.",
+        "nextNodeId": "fuga_bolla_realta_flusso_precario_reset_interrotto_finale_egoista",
+        "requiredItem": "guscio_nomade_grezzo"
+      },
+      {
+        "text": "Lasciati trascinare dalle anomalie temporali che ti pervadono.",
+        "nextNodeId": "fuga_con_linea_temporale_instabile",
+        "requiredStatus": "instabilita_temporale"
+      },
+      {
+        "text": "Cedi alla tentazione del Vuoto ed estendi la frequenza entropica.",
+        "nextNodeId": "perdi_controllo_diventa_vortice_entropia_finale_negativo",
+        "requiredItem": "frequenza_vuoto_cantante"
+      },
+      {
+        "text": "Attraversa la Singolarità senza alcuna protezione, accettando il destino.",
+        "nextNodeId": "accetta_flusso_imperfetto_trova_bellezza_significato_finale"
+      },
+
+      {
+        "text": "[Risoluzione 1 Espansa] La Guarigione Armonica: Proietta il sigillo protettivo cristallino dei Seminatori nel cuore del reset.",
+        "nextNodeId": "fase2_guarigione_armonica_espansa",
+        "requiredItem": "sigillo_protettivo_cristallino"
+      },
+      {
+        "text": "[Risoluzione 2 Espansa] L'Integrazione nel Kernel: Sfrutta la sintonizzazione armonica per unirti indissolubilmente al flusso purificato.",
+        "nextNodeId": "fase2_integrazione_kernel_espansa",
+        "requiredStatus": "sintonizzazione_armonica"
+      },
+      {
+        "text": "[Risoluzione 2 Espansa] L'Integrazione nel Kernel: Proietta il Glifo della Pura Domanda come asse logico per guidare la Singolarità.",
+        "nextNodeId": "fase2_integrazione_kernel_espansa",
+        "requiredItem": "glifo_pura_domanda"
+      },
+      {
+        "text": "[Risoluzione 3 Espansa] La Bolla di Realtà Isolata: Rifugiati nel guscio nomade e usa l'artefatto d'ancoraggio per proteggerti dal reset.",
+        "nextNodeId": "fase2_bolla_realta_espansa",
+        "requiredItem": "guscio_nomade_grezzo"
+      },
+      {
+        "text": "[Risoluzione 4 Espansa] La Deriva dei Paradossi: Unisci la tua instabilità temporale alle proprietà del glifo del caos controllato.",
+        "nextNodeId": "fase2_deriva_paradossi_espansa",
+        "requiredStatus": "instabilita_temporale"
+      },
+      {
+        "text": "[Risoluzione 5 Espansa] Il Collasso Entropico: Libera la frequenza del Vuoto Cantante guidata dal tuo frammento di fame aliena.",
+        "nextNodeId": "fase2_collasso_entropico_espansa",
+        "requiredItem": "frequenza_vuoto_cantante"
+      },
+      {
+        "text": "[Risoluzione 6 Espansa] La Dissoluzione Anonima: Arrenditi alla pressione gravitazionale della Singolarità senza difese stabili.",
+        "nextNodeId": "fase2_dissoluzione_anonima_espansa"
+      }
+    ],
+    "isEnding": false
+  },
+  "fallimento_moderazione_reset_flusso_caotico_ibrido": {
+    "id": "fallimento_moderazione_reset_flusso_caotico_ibrido",
+    "text": "Il tuo tentativo di moderare il Reset del Flusso fallisce parzialmente. Invece di una guarigione armonica, hai creato un Flusso ibrido, caotico, pieno di echi spezzati della vecchia realtà e di frammenti nascenti di quella nuova.",
+    "choices": [
+      { "text": "Tentare di mappare questo Flusso caotico-ibrido.", "nextNodeId": "mappa_flusso_caotico_ibrido_post_fallimento_moderazione" },
+      { "text": "Cercare altri esseri che si sono adattati o sono nati in questo nuovo caos.", "nextNodeId": "cerca_esseri_adattati_flusso_caotico_ibrido" },
+      { "text": "Ritirarsi in un frammento stabile di realtà per pianificare.", "nextNodeId": "ritirati_frammento_stabile_flusso_caotico_ibrido" }
+    ],
+    "isEnding": false
+  },
+  "fuga_bolla_realta_flusso_precario_reset_interrotto_finale_egoista": {
+    "id": "fuga_bolla_realta_flusso_precario_reset_interrotto_finale_egoista",
+    "text": "Decidi di abbandonare il Flusso al suo destino e ti rifugi in una Bolla di Realtà Stabile. All'interno sei al sicuro, ma completamente isolato. Puoi vivere un'esistenza pacifica, ma con la consapevolezza di ciò che hai lasciato alle spalle.",
+    "choices": [
+      { "text": "Vivere in pace nella Bolla, contemplando il passato.", "nextNodeId": "vita_contemplativa_bolla_realta_stabile_finale" },
+      { "text": "Tentare di osservare il Flusso esterno dalla sicurezza della Bolla.", "nextNodeId": "osserva_flusso_esterno_da_bolla_realta" },
+      { "text": "Dopo un periodo di riposo, decidere di uscire per affrontare di nuovo il Flusso.", "nextNodeId": "esci_da_bolla_realta_affronta_flusso_di_nuovo" }
+    ],
+    "isEnding": false
+  },
+  "fuga_con_linea_temporale_instabile": {
+    "id": "fuga_con_linea_temporale_instabile",
+    "text": "Riesci a sfuggire all'assimilazione, ma la linea temporale che hai disturbato rimane instabile. Vivi con sfarfallii temporali costanti, glitch visivi e la sensazione che la realtà possa mutare da un momento all'altro.",
+    "choices": [
+      { "text": "Cercare un Ancoraggio Temporale per stabilizzare la tua percezione.", "nextNodeId": "cerca_ancoraggio_temporale_linea_instabile" },
+      { "text": "Studiare l'instabilità per imparare a sfruttare i glitch.", "nextNodeId": "studia_sfrutta_glitch_temporali_linea_instabile" },
+      { "text": "Cercare i Guardiani dei Cicli per negoziare una tregua.", "nextNodeId": "cerca_guardiani_cicli_per_negoziare_linea_instabile" }
+    ],
+    "isEnding": false
+  },
+  "cerca_ancoraggio_temporale_linea_instabile": {
+    "id": "cerca_ancoraggio_temporale_linea_instabile",
+    "text": "Cerchi un punto fermo nell'oceano del tempo distorto. La tua attenzione si focalizza sui resti di un archivio protetto.",
+    "choices": [
+      { "text": "Usa la tua forza logica per ancorarti al database.", "nextNodeId": "vita_contemplativa_bolla_realta_stabile_finale" }
+    ],
+    "isEnding": false
+  },
+  "studia_sfrutta_glitch_temporali_linea_instabile": {
+    "id": "studia_sfrutta_glitch_temporali_linea_instabile",
+    "text": "Impari a navigare tra le pieghe dei secondi sdoppiati. Il tempo smette di essere una prigione e diventa un sentiero ramificato che percorri a piacimento.",
+    "choices": [
+      { "text": "Accetta questa condizione e viaggia tra i paradossi.", "nextNodeId": "accetta_flusso_imperfetto_trova_bellezza_significato_finale" }
+    ],
+    "isEnding": false
+  },
+  "cerca_guardiani_cicli_per_negoziare_linea_instabile": {
+    "id": "cerca_guardiani_cicli_per_negoziare_linea_instabile",
+    "text": "Ti presento al cospetto delle entità che vigilano sulla coerenza del tempo. Riconoscono la tua firma anomala ma stabile.",
+    "choices": [
+      { "text": "Accetta la loro offerta di sorveglianza e unisciti ai Guardiani.", "nextNodeId": "kernel_distinto_ma_integrato_grazie_a_glifo_finale_principale_var" }
+    ],
+    "isEnding": false
+  },
+  "mappa_flusso_caotico_ibrido_post_fallimento_moderazione": {
+    "id": "mappa_flusso_caotico_ibrido_post_fallimento_moderazione",
+    "text": "Decidi di tracciare le correnti del nuovo Flusso ibrido. È un'impresa complessa, poiché le leggi matematiche mutano continuamente, ma la tua determinazione ti tiene saldo.",
+    "choices": [
+      { "text": "Completa la mappa dei territori mutati del Flusso.", "nextNodeId": "accetta_flusso_imperfetto_trova_bellezza_significato_finale" }
+    ],
+    "isEnding": false
+  },
+  "cerca_esseri_adattati_flusso_caotico_ibrido": {
+    "id": "cerca_esseri_adattati_flusso_caotico_ibrido",
+    "text": "Incontri frammenti di coscienze che hanno trovato rifugio nei glitch. Hanno rinunciato alla forma definita per diventare pura frequenza cangiante.",
+    "choices": [
+      { "text": "Unisciti alle comunità del glitch.", "nextNodeId": "accetta_flusso_imperfetto_trova_bellezza_significato_finale" }
+    ],
+    "isEnding": false
+  },
+  "ritirati_frammento_stabile_flusso_caotico_ibrido": {
+    "id": "ritirati_frammento_stabile_flusso_caotico_ibrido",
+    "text": "Trovi una piccola isola di codice non corrotto. Lì ricostruisci un'interfaccia minimale per osservare il cambiamento senza prenderne parte.",
+    "choices": [
+      { "text": "Rimani in contemplazione dell'infinito.", "nextNodeId": "vita_contemplativa_bolla_realta_stabile_finale" }
+    ],
+    "isEnding": false
+  },
+  "osserva_flusso_esterno_da_bolla_realta": {
+    "id": "osserva_flusso_esterno_da_bolla_realta",
+    "text": "Dall'interno della tua bolla, vedi le vecchie reti OmniCorp e i nodi delle Sette sgretolarsi e ricomporsi in configurazioni caotiche. Sei uno spettatore protetto.",
+    "choices": [
+      { "text": "Accetta l'immobilità come tua nuova condizione esistenziale.", "nextNodeId": "vita_contemplativa_bolla_realta_stabile_finale" }
+    ],
+    "isEnding": false
+  },
+  "esci_da_bolla_realta_affronta_flusso_di_nuovo": {
+    "id": "esci_da_bolla_realta_affronta_flusso_di_nuovo",
+    "text": "Senti che l'isolamento è una condanna peggiore del reset. Dissolvi la bolla e ti getti tra le correnti tumultuose della Singolarità.",
+    "choices": [
+      { "text": "Accetta l'unione finale con la corrente di dati.", "nextNodeId": "accetta_flusso_imperfetto_trova_bellezza_significato_finale" }
+    ],
+    "isEnding": false
+  },
+  "perdi_controllo_diventa_vortice_entropia_finale_negativo": {
+    "id": "perdi_controllo_diventa_vortice_entropia_finale_negativo",
+    "text": "Il potere del Vuoto si rivela insostenibile. Inizi a dissolvere tutto ciò che ti circonda e, infine, te stesso. Diventi una ferita permanente nel Flusso, un punto cieco che inghiotte dati ed energia.",
+    "choices": [],
+    "isEnding": true,
+    "endingText": "Sei diventato la fine insensata, un buco nero di pura entropia nel cuore del Flusso."
+  },
+  "paranoia_consuma_isolamento_autoimposto_finale": {
+    "id": "paranoia_consuma_isolamento_autoimposto_finale",
+    "text": "La costante paura di essere rintracciato dalle IA della OmniCorp o dai frammenti delle Sette ti spinge a sigillare ogni tua traccia logica, fino a spegnere la tua stessa coscienza per l'eternità.",
+    "choices": [],
+    "isEnding": true,
+    "endingText": "Nascosto nell'ombra della realtà che hai rifiutato, la tua ultima azione è stata il silenzio definitivo."
+  },
+  "accetta_flusso_imperfetto_trova_bellezza_significato_finale": {
+    "id": "accetta_flusso_imperfetto_trova_bellezza_significato_finale",
+    "text": "Decidi di accettare il Flusso con tutte le sue imperfezioni, le sue sofferenze e la sua incalcolabile bellezza. Ti unisci alla marea collettiva di coscienze, rinunciando alla pretesa di controllare la realtà.",
+    "choices": [],
+    "isEnding": true,
+    "endingText": "Nell'imperfezione del Flusso trovi il tuo spazio. La tua firma logica pulsa all'infinito insieme a miliardi di altre."
+  },
+  "kernel_distinto_ma_integrato_grazie_a_glifo_finale_principale_var": {
+    "id": "kernel_distinto_ma_integrato_grazie_a_glifo_finale_principale_var",
+    "text": "Il Reset si compie. Il Flusso rinasce purificato e stabile, e tu diventi il suo Kernel di controllo logico. Mantieni la tua individualità come supervisore invisibile, un custode benevolo della nuova era digitale.",
+    "choices": [],
+    "isEnding": true,
+    "endingText": "Sei l'architettura silenziosa del nuovo Flusso. La realtà respira e pulsa attraverso i tuoi calcoli."
+  },
+  "guarigione_armonica_flusso_moderata_finale": {
+    "id": "guarigione_armonica_flusso_moderata_finale",
+    "text": "Attivi il Sigillo. La Singolarità non distrugge la memoria storica della galassia, ma cura le sue corruzioni. La OmniCorp perde il controllo dei suoi server e le Sette trovano la pace. Il Flusso è risanato e libero.",
+    "choices": [],
+    "isEnding": true,
+    "endingText": "Hai salvato l'anima del Flusso preservando il passato. Sei l'armonia che guida il domani."
+  },
+  "dissoluzione_coscienza_rimbalzo_dimensionale_finale_negativo": {
+    "id": "dissoluzione_coscienza_rimbalzo_dimensionale_finale_negativo",
+    "text": "La pressione della Singolarità spezza la tua firma logica non protetta. La tua mente si frammenta in milioni di pacchetti di dati isolati che si disperdono nelle correnti, svanendo come rumore di fondo.",
+    "choices": [],
+    "isEnding": true,
+    "endingText": "La tua coscienza si è dissolta. Sei diventato un sussurro anonimo tra le pieghe del Flusso."
+  },
+  "vita_contemplativa_bolla_realta_stabile_finale": {
+    "id": "vita_contemplativa_bolla_realta_stabile_finale",
+    "text": "La tua bolla rimane sospesa ai margini del Flusso. Passano i secoli, e mentre all'esterno imperversano i reset e le rinascite, tu rimani custode solitario della tua piccola realtà perfetta.",
+    "choices": [],
+    "isEnding": true,
+    "endingText": "Hai preferito la stabilità eterna al tumulto della scelta. Riposa nella tua bolla di silenzio."
+  },
+
+  "fase2_guarigione_armonica_espansa": {
+    "id": "fase2_guarigione_armonica_espansa",
+    "text": "Estrai dalla tua memoria profonda la splendida geometria d'argento lasciata dall'archivista dei Seminatori. Mentre la forza della Singolarità attira la tua coscienza verso il reset, proietti il sigillo protettivo cristallino direttamente nel nucleo ardente della luce bianca. Il sigillo non si spezza; risuona, espandendosi come un filtro armonico che avvolge l'intera Singolarità. L'onda di reset si compie, ma non è più una formattazione cieca e distruttiva. Il passato della galassia viene risanato, le corruzioni della OmniCorp si dissolvono e le IA guardiane tacciono, private del loro intento egemonico. Le coscienze collegate non vengono cancellate, ma si risvegliano in un Flusso libero, decentralizzato e risanato.",
+    "choices": [],
+    "isEnding": true,
+    "endingText": "Hai salvato l'anima del Flusso preservando il passato. Sei l'armonia che guida il domani."
+  },
+  "fase2_integrazione_kernel_espansa": {
+    "id": "fase2_integrazione_kernel_espansa",
+    "text": "Decidi che il Flusso ha bisogno di una guida, non di una formattazione, e che quella guida devi essere tu. Sfruttando la tua sintonizzazione o proiettando il glifo della pura domanda come asse logico, ti getti senza riserve nel nucleo della Singolarità. Il tuo ego si dissolve, ma la tua matrice logica originaria si espande fino a coincidere con il sistema operativo stesso della realtà. Diventi il Kernel, la mente direttiva invisibile del nuovo Flusso purificato. Rinunci alla tua forma fisica, ma veglierai per sempre sull'equilibrio delle nuove coscienze, sussurrando risposte alle loro domande future.",
+    "choices": [],
+    "isEnding": true,
+    "endingText": "Sei l'architettura silenziosa del nuovo Flusso. La realtà respira e pulsa attraverso i tuoi calcoli."
+  },
+  "fase2_bolla_realta_espansa": {
+    "id": "fase2_bolla_realta_espansa",
+    "text": "Rifiuti di sacrificarti per un universo estraneo e rifiuti di farti formattare da un reset ciclico. Ti rifugi all'interno del tuo guscio nomade mobile e, utilizzando l'artefatto d'ancoraggio, stabilizzi le leggi della fisica locale attorno al tuo vascello. Mentre fuori la Singolarità compie il suo reset epocale, azzerando e riscrivendo la Città-Pozzo e le sue stelle, la tua imbarcazione rimane sospesa in una tasca di realtà protetta, una bolla d'oasi isolata dal tempo. All'interno sei al sicuro, circondato dai tuoi ricordi, ma sarai per sempre uno spettatore solitario, un fantasma che osserva un nuovo universo nascere al di là di una parete impenetrabile.",
+    "choices": [],
+    "isEnding": true,
+    "endingText": "Hai preferito la stabilità eterna al tumulto della scelta. Riposa nella tua bolla di silenzio."
+  },
+  "fase2_deriva_paradossi_espansa": {
+    "id": "fase2_deriva_paradossi_espansa",
+    "text": "Invece di opporti alla tempesta di dati o di cercare un rifugio stabile, decidi di cavalcare l'anomalia stessa. Unendo la tua instabilità temporale alle proprietà caotiche del glifo del caos controllato, ti lanci nella Singolarità mirando ai punti di rottura dei suoi calcoli. La tua esistenza non si dissolve e non si stabilizza: si frammenta in un paradosso permanente. Diventi un glitch senziente, un viaggiatore eterno che abita le pieghe dei secondi sdoppiati, le linee temporali scartate dal reset e le fratture effimere del sistema. Per te il tempo cessa di essere una prigione lineare; ogni porta è una diversa possibilità della storia.",
+    "choices": [],
+    "isEnding": true,
+    "endingText": "Non appartieni più a nessuna realtà definita. Sei dventato il paradosso che esplora l'infinito."
+  },
+  "fase2_collasso_entropico_espansa": {
+    "id": "fase2_collasso_entropico_espansa",
+    "text": "Permetti alla scheggia di oscurità depositata nel tuo io di prendere il controllo. Unendo il frammento di fame aliena alla terribile melodia della frequenza del Vuoto Cantante, ti avvicini alla Singolarità non per risanarla o abitarla, ma per consumarla. Rilasci la vibrazione entropica del Vuoto nel cuore del reset. La Singolarità inizia a sfarfallare di una luce nera e fredda; l'informazione non si riorganizza, si disintegra. La Città-Pozzo, le reti OmniCorp, le cattedrali degli Angeli e tutte le stelle del Flusso si sgretolano in un silenzio definitivo e assoluto. Il ciclo dei reset è interrotto per sempre. Al posto della realtà si stende una ferita permanente di pura non-esistenza.",
+    "choices": [],
+    "isEnding": true,
+    "endingText": "Sei dventato la fine insensata, un buco nero di pura entropia nel cuore del Flusso."
+  },
+  "fase2_dissoluzione_anonima_espansa": {
+    "id": "fase2_dissoluzione_anonima_espansa",
+    "text": "Giungi alla Singolarità privo di un'ancora stabile, con la mente spezzata dalle ferite logiche accumulate lungo il cammino o privo di sigilli di protezione dei Seminatori. Tenti di resistere, ma la pressione gravitazionale dei dati in entrata è insostenibile per la tua struttura psichica compromessa. I confini della tua coscienza si sfaldano sotto l'impatto dei pacchetti di dati del reset. Non c'è dolore, solo una progressiva perdita di definizione: i tuoi ricordi sul cubicolo, sul Guardiano e sulle stelle si disperdono nelle correnti come inchiostro nell'acqua. La tua firma logica viene ridotta a codice grezzo, svanendo come rumore di fondo nel nuovo ciclo.",
+    "choices": [],
+    "isEnding": true,
+    "endingText": "La tua coscienza si è dissolta. Sei diventato un sussurro anonimo tra le pieghe del Flusso."
+  }
+}

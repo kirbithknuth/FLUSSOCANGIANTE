@@ -1,0 +1,569 @@
+{
+  "_metadata": {
+    "chapter_name": "Capitolo 2: La Crisi Immediata (Fuga o Giudizio)",
+    "description": "Le conseguenze immediate della scelta del Capitolo 1. Il giocatore deve sopravvivere all'interrogatorio del Guardiano nell'Osservatorio, oppure fuggire nei pericolosi Condotti sotterranei della Città-Pozzo."
+  },
+  "verso_osservatorio_dissenso": {
+    "id": "verso_osservatorio_dissenso",
+    "text": "Il Guardiano ti fa cenno di seguirlo. Le pareti del cubicolo si dissolvono in un corridoio di metallo lucidato a specchio che riflette non te, ma paesaggi distorti di altre realtà. L'Osservatorio, ti spiega il Guardiano mentre camminate, è un luogo in cui vengono studiati coloro che, come te, hanno una 'percezione disallineata' dal consenso del Flusso. Alcuni sono artisti, altri profeti, altri semplicemente fuggiaschi. 'Qui, il dissenso non è punito, ma analizzato. A volte, da esso nascono nuove correnti del Flusso stesso.'",
+    "choices": [
+      {
+        "text": "Chiedere al Guardiano della sua natura.",
+        "nextNodeId": "chiedi_natura_guardiano"
+      },
+      {
+        "text": "Osservare attentamente i riflessi nei corridoi.",
+        "nextNodeId": "osserva_riflessi_corridoio"
+      },
+      {
+        "text": "'Cosa succede a chi viene giudicato... inutile o pericoloso?'",
+        "nextNodeId": "giudizio_osservatorio_dissenso"
+      },
+      {
+        "text": "[Approfondimento Narrativo] Scendi nei meandri del Pozzo ed esplora la Discesa nel Pozzo.",
+        "nextNodeId": "fase1_discesa_nel_pozzo"
+      }
+    ],
+    "isEnding": false
+  },
+  "chiedi_natura_guardiano": {
+    "id": "chiedi_natura_guardiano",
+    "text": "\"Cosa sei esattamente?\" chiedi, osservando la superficie specchiante della sua armatura. Il Guardiano non si scompone. \"Sono un'ancora,\" risponde con la sua voce metallica. \"Un limite necessario affinché il consenso generale non si sfaldi nell'entropia del Flusso. Esisto per impedire che vi disperdiate.\"",
+    "choices": [
+      {
+        "text": "Osservare con maggiore attenzione i corridoi specchianti.",
+        "nextNodeId": "osserva_riflessi_corridoio"
+      },
+      {
+        "text": "Chiedere quale sia la sorte di chi viene giudicato non idoneo.",
+        "nextNodeId": "giudizio_osservatorio_dissenso"
+      }
+    ],
+    "isEnding": false
+  },
+  "osserva_riflessi_corridoio": {
+    "id": "osserva_riflessi_corridoio",
+    "text": "Ti concentri sulle pareti di metallo lucido del corridoio. Nei riflessi non vedi la tua figura attuale, ma proiezioni di te stesso in altre condizioni: alcune intrappolate in cubicoli industriali, altre che fluttuano prive di forma nel vuoto. Un'immagine in particolare sembra suggerirti un'apertura invisibile nella struttura logica del corridoio.",
+    "choices": [
+      {
+        "text": "Usa la tua sintonizzazione per aprire il passaggio nascosto.",
+        "nextNodeId": "stabilizza_flusso_febbrile",
+        "requiredStatus": "sintonizzazione_armonica"
+      },
+      {
+        "text": "Seguire le indicazioni del riflesso per proseguire verso l'Osservatorio.",
+        "nextNodeId": "giudizio_osservatorio_dissenso"
+      },
+      {
+        "text": "Distogliere lo sguardo dalle proiezioni e interrogare il Guardiano.",
+        "nextNodeId": "chiedi_natura_guardiano"
+      }
+    ],
+    "isEnding": false
+  },
+  "giudizio_osservatorio_dissenso": {
+    "id": "giudizio_osservatorio_dissenso",
+    "text": "Raggiungete una camera circolare sospesa sul nulla. Al centro fluttua una lente monumentale che riflette debolmente le correnti del Flusso. \"Chi dissente dal consenso viene analizzato aqui,\" spiega il Guardiano. \"Se la tua anomalia è sterile, la tua configurazione verrà resettata. Se invece mostra potenziale creativo, sarai integrato.\"",
+    "choices": [
+      {
+        "text": "Accettare il processo di esame dell'Osservatorio.",
+        "nextNodeId": "chi_gestisce_osservatorio"
+      },
+      {
+        "text": "Rifiutare l'esame e tentare una riconnessione forzata al Flusso per fuggire.",
+        "nextNodeId": "riconnetti_flusso_forzato"
+      }
+    ],
+    "isEnding": false
+  },
+  "chiedi_info_osservatorio": {
+    "id": "chiedi_info_osservatorio",
+    "text": "'L'Osservatorio del Dissenso è... un prisma,' dice il Guardiano. 'Raccoglie le luci anomale e le scompone, cercando di capire se illuminano nuove vie o se sono solo fuochi fatui. La stabilità del consenso è importante, ma la stagnazione è morte. Il Flusso stesso è cambiamento.' La sua risposta è più filosofica di quanto ti aspettassi.",
+    "choices": [
+      {
+        "text": "Accettare di andare all'Osservatorio.",
+        "nextNodeId": "verso_osservatorio_dissenso"
+      },
+      {
+        "text": "Chiedere chi gestisce l'Osservatorio.",
+        "nextNodeId": "chi_gestisce_osservatorio"
+      }
+    ],
+    "isEnding": false
+  },
+  "chi_gestisce_osservatorio": {
+    "id": "chi_gestisce_osservatorio",
+    "text": "Il Guardiano inclina la testa, un gesto quasi impercettibile. 'L'Osservatorio non è gestito nel senso di una gerarchia di potere. È un'intelligenza collettiva, un Consenso dei Dissentienti Qualificati. Coloro che hanno dimostrato di poter navigare il paradosso e la dissonanza senza soccombere contribuiscono alla sua esistenza.'",
+    "choices": [
+      {
+        "text": "Accettare di andare all'Osservatorio, incuriosito da questa struttura.",
+        "nextNodeId": "verso_osservatorio_dissenso"
+      },
+      {
+        "text": "Chiedere se si può diventare parte di questo 'Consenso'.",
+        "nextNodeId": "diventare_parte_consenso_osservatorio"
+      },
+      {
+        "text": "Esprimere scetticismo sulla natura di questa 'gestione'.",
+        "nextNodeId": "scetticismo_gestione_osservatorio"
+      }
+    ],
+    "isEnding": false
+  },
+  "diventare_parte_consenso_osservatorio": {
+    "id": "diventare_parte_consenso_osservatorio",
+    "text": "L'idea di contribuire attivamente a questa struttura ti convince. Ti offri per l'integrazione. La lente al centro dell'Osservatorio proietta filamenti di dati argentei che si connettono alla tua mente, analizzando i tuoi schemi di pensiero per valutarne la compatibilità.",
+    "choices": [
+      {
+        "text": "Sottoporti completamente all'analisi della lente.",
+        "nextNodeId": "info_corporazioni",
+        "nextChapter": "chapter_3.json",
+        "effects": {
+          "give_status": "fede_sintetica"
+        }
+      },
+      {
+        "text": "Esprimere dubbi sulla reale libertà di questa gestione.",
+        "nextNodeId": "scetticismo_gestione_osservatorio"
+      }
+    ],
+    "isEnding": false
+  },
+  "scetticismo_gestione_osservatorio": {
+    "id": "scetticismo_gestione_osservatorio",
+    "text": "\"Un consenso basato sul dissenso coordinato rimane una forma di controllo,\" affermi. Il Guardiano inclina leggermente l'elmo. \"L'alternativa all'ordine coordinato è la frammentazione o l'assorbimento da parte di entità ben meno tolleranti. Ma la scelta finale spetta alla tua struttura logica.\"",
+    "choices": [
+      {
+        "text": "Rivedere la tua posizione e accettare l'analisi dell'Osservatorio.",
+        "nextNodeId": "verso_osservatorio_dissenso"
+      },
+      {
+        "text": "Tentare di fuggire nei condotti prima che l'esame abbia inizio.",
+        "nextNodeId": "fuggi_guardiano"
+      }
+    ],
+    "isEnding": false
+  },
+  "riconnetti_flusso_forzato": {
+    "id": "riconnetti_flusso_forzato",
+    "text": "Ignori il Guardiano, concentrandoti sul residuo di connessione. Lo sforzo è immenso. Senti una crepa aprirsi nella tua mente, e per un istante, il Flusso ritorna... ma è distorto, urlante, pieno di echi ostili. Un dolore lancinante ti esplode dietro gli occhi.",
+    "choices": [
+      {
+        "text": "Interrompere il tentativo, sopportando il dolore.",
+        "nextNodeId": "interrompi_riconnessione_dolore"
+      },
+      {
+        "text": "Persistere, cercando di attraversare la barriera di dolore.",
+        "nextNodeId": "persisti_riconnessione_dolore"
+      }
+    ],
+    "isEnding": false
+  },
+  "interrompi_riconnessione_dolore": {
+    "id": "interrompi_riconnessione_dolore",
+    "text": "Con uno strattone mentale, recidi il tentativo. Il dolore rifluisce lentamente, lasciandoti spossato. Il Guardiano ti osserva: \"Interessante. La resistenza è forte. Ma la cicatrice che hai creato ti renderà più facile da trovare per altri.\"",
+    "choices": [
+      {
+        "text": "Chiedere chi siano questi 'altri'.",
+        "nextNodeId": "chiedi_info_altri_guardiano"
+      },
+      {
+        "text": "Restare in silenzio, cercando di recuperare le forze.",
+        "nextNodeId": "silenzio_recupero_forze"
+      },
+      {
+        "text": "Chiedere al Guardiano perché ti ha lasciato provare.",
+        "nextNodeId": "perche_lasciato_provare_guardiano"
+      }
+    ],
+    "isEnding": false
+  },
+  "persisti_riconnessione_dolore": {
+    "id": "persisti_riconnessione_dolore",
+    "text": "Stringi i denti e spingi attraverso il muro di dolore. È un'agonia, ma dall'altra parte ritrovi il Flusso. Vedi le 'cuciture' della tua realtà locale, i punti di ancoraggio e la presenza fredda del Guardiano. La tua connessione è instabile, febbrile.",
+    "choices": [
+      {
+        "text": "Usare questa connessione febbrile per scrutare il Guardiano.",
+        "nextNodeId": "scruta_guardiano_flusso_febbrile"
+      },
+      {
+        "text": "Tentare di stabilizzare la connessione al Flusso.",
+        "nextNodeId": "stabilizza_flusso_febbrile"
+      },
+      {
+        "text": "Provare a fuggire nel Flusso, abbandonando il corpo fisico.",
+        "nextNodeId": "fuggi_nel_flusso_abbandono_corpo"
+      }
+    ],
+    "isEnding": false
+  },
+  "chiedi_info_altri_guardiano": {
+    "id": "chiedi_info_altri_guardiano",
+    "text": "\"Chi sono gli altri di cui parli?\" domandi. \"Entità predatrici del Flusso, corporazioni come la OmniCorp che cercano di codificare ogni pensiero, e sette fanatiche che desiderano solo la dissoluzione,\" risponde. \"Sei un'anomalia instabile; per molti saresti una risorsa.\"",
+    "choices": [
+      {
+        "text": "Rimanere in silenzio per concentrarti sul recupero delle forze.",
+        "nextNodeId": "silenzio_recupero_forze"
+      },
+      {
+        "text": "Chiedere perché ti ha permesso di forzare la connessione.",
+        "nextNodeId": "perche_lasciato_provare_guardiano"
+      }
+    ],
+    "isEnding": false
+  },
+  "silenzio_recupero_forze": {
+    "id": "silenzio_recupero_forze",
+    "text": "Decidi di non rispondere. Concentri la tua volontà residua per arginare il dolore psichico. Lentamente, la frequenza delle fitte diminuisce, restituendoti una parziale lucidità d'azione. Il Guardiano osserva impassibile.",
+    "choices": [
+      {
+        "text": "Porre domande sugli altri soggetti che ti cercano.",
+        "nextNodeId": "chiedi_info_altri_guardiano"
+      },
+      {
+        "text": "Chiedere perché ti ha permesso di compiere questo tentativo.",
+        "nextNodeId": "perche_lasciato_provare_guardiano"
+      }
+    ],
+    "isEnding": false
+  },
+  "perche_lasciato_provare_guardiano": {
+    "id": "perche_lasciato_provare_guardiano",
+    "text": "\"Perché mi hai lasciato tentare la connessione se sapevi a quale agonia andavo incontro?\" chiedi. \"La resistenza alla pressione del Flusso è un indicatore della tua stabilità psichica,\" risponde. \"Ora sappiamo che la tua struttura può sopportare carichi elevati.\"",
+    "choices": [
+      {
+        "text": "Accettare il tuo destino e seguirlo all'Osservatorio.",
+        "nextNodeId": "verso_osservatorio_dissenso"
+      },
+      {
+        "text": "Tentare una mossa disperata di fuga verso i condotti.",
+        "nextNodeId": "fuggi_guardiano"
+      }
+    ],
+    "isEnding": false
+  },
+  "scruta_guardiano_flusso_febbrile": {
+    "id": "scruta_guardiano_flusso_febbrile",
+    "text": "Attraverso la lente distorta del dolore, analizzi la firma energetica del Guardiano. Ti rendi conto che non è una creatura biologica, bensì una proieziona di logica pura strutturata all'interno del Flusso. Vedi i filamenti logici che governano i suoi movimenti.",
+    "choices": [
+      {
+        "text": "Cercare di sfruttare questa conoscenza per stabilizzare il tuo flusso.",
+        "nextNodeId": "stabilizza_flusso_febbrile"
+      },
+      {
+        "text": "Usare la connessione febbrile per tentare una fuga spirituale.",
+        "nextNodeId": "fuggi_nel_flusso_abbandono_corpo"
+      }
+    ],
+    "isEnding": false
+  },
+  "stabilizza_flusso_febbrile": {
+    "id": "stabilizza_flusso_febbrile",
+    "text": "Con uno sforzo di volontà, sintonizzi il tuo dolore sulle armoniche del Flusso locale. La febbre mentale si placa, lasciando il posto a una percezione fredda e focalizzata. Riesci a riguadagnare il controllo.",
+    "choices": [
+      {
+        "text": "Usa i dati diagnostici per forzare l'interfaccia dell'Osservatorio.",
+        "nextNodeId": "info_corporazioni",
+        "nextChapter": "chapter_3.json",
+        "requiredItem": "dati_diagnostica_cubicolo"
+      },
+      {
+        "text": "Abbandonare l'involucro fisico e proiettarti interamente nel Flusso.",
+        "nextNodeId": "fuggi_nel_flusso_abbandono_corpo"
+      }
+    ],
+    "isEnding": false
+  },
+  "fuggi_nel_flusso_abbandono_corpo": {
+    "id": "fuggi_nel_flusso_abbandono_corpo",
+    "text": "Scegli di abbandonare temporaneamente il tuo supporto materiale. La tua coscienza si riversa nelle correnti aperte del Flusso. Dietro di te, il Guardiano rimane immobile accanto a un guscio fisico ormai vuoto. Sei libero, ma privo di ancoraggi stabili.",
+    "choices": [
+      {
+        "text": "Cercare la presenza del Cartografo dei Non-Luoghi.",
+        "nextNodeId": "comunica_scintille",
+        "nextChapter": "chapter_4.json"
+      },
+      {
+        "text": "Fuggire verso i nodi remoti per analizzare le Sette del Flusso.",
+        "nextNodeId": "info_sette_flusso",
+        "nextChapter": "chapter_3.json"
+      }
+    ],
+    "isEnding": false
+  },
+  "fuggi_guardiano": {
+    "id": "fuggi_guardiano",
+    "text": "Scatti. Il Guardiano si muove con velocità innaturale, ma l'ambiente del cubicolo offre appigli. Un pannello di manutenzione cede sotto un colpo. Ti infili in un condotto buio e stretto. L'eco metallico dei tuoi movimenti risuona nel silenzio del Guardiano, che decide di non inseguirti immediatamente.",
+    "choices": [
+      {
+        "text": "Proseguire nel condotto alla cieca.",
+        "nextNodeId": "condotto_cieco"
+      },
+      {
+        "text": "Cercare un'uscita o uno schema dei condotti.",
+        "nextNodeId": "schema_condotti"
+      }
+    ],
+    "isEnding": false
+  },
+  "condotto_cieco": {
+    "id": "condotto_cieco",
+    "text": "Strisci nell'oscurità, il metallo freddo contro la pelle. Il condotto si restringe e si biforca. Scegli a caso, guidato solo dall'istinto. Sbuchi in una vasta caverna sotterranea, illuminata da funghi bioluminescenti. Al centro, un lago di liquido nero e oleoso.",
+    "choices": [
+      {
+        "text": "Esaminare il lago nero.",
+        "nextNodeId": "esamina_lago_nero_sotterraneo"
+      },
+      {
+        "text": "Cercare un'altra via d'uscita dalla caverna.",
+        "nextNodeId": "uscita_caverna_funghi"
+      },
+      {
+        "text": "Toccare uno dei funghi bioluminescenti.",
+        "nextNodeId": "tocca_fungo_luminescente"
+      }
+    ],
+    "isEnding": false
+  },
+  "esamina_lago_nero_sotterraneo": {
+    "id": "esamina_lago_nero_sotterraneo",
+    "text": "Ti avvicini al lago oleoso. La sua superficie immobile riflette schemi geometrici complessi. Sfiorando il liquido, rilevi che si tratta di un fluido di raffreddamento sintetico, residuo delle sale macchine sotterranee della OmniCorp. Contiene tracce di flussi dati corrotti.",
+    "choices": [
+      {
+        "text": "Usa la chiave grezza per forzare la valvola di drenaggio delle tubature.",
+        "nextNodeId": "schema_condotti",
+        "requiredItem": "chiave_grezza"
+      },
+      {
+        "text": "Cercare una via d'uscita per allontanarti da questo luogo.",
+        "nextNodeId": "uscita_caverna_funghi"
+      }
+    ],
+    "isEnding": false
+  },
+  "uscita_caverna_funghi": {
+    "id": "uscita_caverna_funghi",
+    "text": "Ti muovi con prudenza tra i funghi luminescenti. Sul fondo della caverna trovi una stretta fessura artificiale provvista di pioli metallici che conduce verso l'alto.",
+    "choices": [
+      {
+        "text": "Iniziare la salita verso i livelli superiori della struttura.",
+        "nextNodeId": "condotto_verso_alto"
+      },
+      {
+        "text": "Seguire una conduttura di drenaggio per cercare un'uscita alternativa.",
+        "nextNodeId": "uscita_totale_citta_pozzo"
+      }
+    ],
+    "isEnding": false
+  },
+  "tocca_fungo_luminescente": {
+    "id": "tocca_fungo_luminescente",
+    "text": "Sfiori delicatamente la superficie di uno dei funghi. Una debole scarica bio-elettrica attraversa la tua interfaccia neurale, agendo come un parziale sedativo. La tua percezione sensoriale si stabilizza temporaneamente.",
+    "choices": [
+      {
+        "text": "Esaminare con cautela il lago nero sotterraneo.",
+        "nextNodeId": "esamina_lago_nero_sotterraneo"
+      },
+      {
+        "text": "Esplorare la caverna alla ricerca di un'uscita.",
+        "nextNodeId": "uscita_caverna_funghi"
+      }
+    ],
+    "isEnding": false
+  },
+  "schema_condotti": {
+    "id": "schema_condotti",
+    "text": "Tastando le pareti del condotto, trovi un pannello di accesso non bloccato. Mostra una mappa tridimensionale e cangiante dei sistemi di servizio della Città-Pozzo. Noti un condotto principale che sembra portare verso l'alto, verso le zone industriali della OmniCorp.",
+    "choices": [
+      {
+        "text": "Seguire il condotto verso i settori alti.",
+        "nextNodeId": "condotto_verso_alto"
+      },
+      {
+        "text": "Cercare una via per uscire completamente dalla Città-Pozzo.",
+        "nextNodeId": "uscita_totale_citta_pozzo"
+      }
+    ],
+    "isEnding": false
+  },
+  "condotto_verso_alto": {
+    "id": "condotto_verso_alto",
+    "text": "Sali lungo la scala di servizio. Man mano che procedi, la densità dell'aria cambia e avverti le vibrazioni delle installazioni soprastanti. Sbuchi in un vicolo cieco vicino a un terminale di rete non presidiato.",
+    "choices": [
+      {
+        "text": "Connettiti al terminale per intercettare i dati riservati delle corporazioni.",
+        "nextNodeId": "info_corporazioni",
+        "nextChapter": "chapter_3.json",
+        "effects": {
+          "give_item": "backdoor_omnicorp"
+        }
+      },
+      {
+        "text": "Trovare un luogo isolato dove cercare un contatto spirituale con il Flusso.",
+        "nextNodeId": "info_sette_flusso",
+        "nextChapter": "chapter_3.json"
+      }
+    ],
+    "isEnding": false
+  },
+  "uscita_totale_citta_pozzo": {
+    "id": "uscita_totale_citta_pozzo",
+    "text": "Seguendo le tubazioni del drenaggio industriale, trovi un condotto di scarico che si affaccia all'esterno. Di fronte a te si stendono i deserti acidi del settore esterno. È una landa desolata, ma totalmente libera dal controllo diretto del Consenso.",
+    "choices": [
+      {
+        "text": "Inoltrarsi nelle anomalie esterne per cercare la ferita energetica di Krell.",
+        "nextNodeId": "indaga_nodo_krell",
+        "nextChapter": "chapter_3.json",
+        "effects": {
+          "give_status": "instabilita_temporale"
+        }
+      },
+      {
+        "text": "Rientrare con cautela nella Città-Pozzo usando un terminale di servizio esterno.",
+        "nextNodeId": "info_corporazioni",
+        "nextChapter": "chapter_3.json"
+      }
+    ],
+    "isEnding": false
+  },
+
+  "fase1_discesa_nel_pozzo": {
+    "id": "fase1_discesa_nel_pozzo",
+    "text": "Varcato il Cancello Logico, l'illusione di isolamento del cubicolo si dissolve istantaneamente. Ti ritrovi sospeso su una passerella grigliata di metallo industriale, umida di condensa e lubrificanti esausti. Sotto di te si spalanca l’abisso vertiginoso della Città-Pozzo: una megastruttura sotterranea che si sviluppa interamente in verticale, dove chilometri di cavi a fibra ottica spessi come tronchi d'albero collegano livelli sovrapposti di piattaforme industriali, alloggi di bio-cemento e condotti sibilanti. L'aria ha un sapore ferroso, saturo di ozono e vapori acidi. Il silenzio è un lusso dimenticato; qui tutto vibra del ronzio sommesso ma onnipresente della rete OmniCorp. Mentre cerchi di orientarti, una debole luce azzurrina spazza le pareti metalliche sopra di te. È un raggio di scansione, una pattuglia di droni OmniCorp.",
+    "choices": [
+      { "text": "Muoversi con prudenza e cautela tra i riflessi metallici per eludere le scansioni.", "nextNodeId": "fase1_discesa_furtiva" },
+      { "text": "Sei spossato dalle scelte precedenti e ti muovi di fretta, facendoti intercettare dal raggio.", "nextNodeId": "fase1_discesa_rilevata" }
+    ],
+    "isEnding": false
+  },
+  "fase1_discesa_furtiva": {
+    "id": "fase1_discesa_furtiva",
+    "text": "Grazie al tuo incedere calcolato, scivoli nell'ombra ed eviti il raggio di scansione. Tuttavia, mentre tenti di orientarti, una figura si distacca dalla nebbia di vapore termico. È il Guardiano, un'entità protocollare rivestita di un'armatura specchiante che riflette non il corridoio circostante, ma versioni distorte e frammentate di altre realtà. Non impugna armi, ma la sua sola presenza esercita una pressione gravitazionale sulla tua mente. \"La tua firma è instabile,\" pronuncia una voce che risuona direttamente nei tuoi canali uditivi come logica pura. \"Stai scivolando fuori dal consenso. Seguimi. L'Osservatorio analizzerà la tua deviazione.\"",
+    "choices": [
+      { "text": "Accetta l'invito del Guardiano e seguilo verso l'Osservatorio del Dissenso.", "nextNodeId": "fase2_via_osservatorio" },
+      { "text": "Rifiuta e compi un salto disperato nel condotto di manutenzione aperto sottostante.", "nextNodeId": "fase3_condotti_servizio" }
+    ],
+    "isEnding": false
+  },
+  "fase1_discesa_rilevata": {
+    "id": "fase1_discesa_rilevata",
+    "text": "Il raggio azzurro sfiora la tua proiezione energetica. Senti una sferzata fredda lungo la nuca: i sistemi centrali hanno registrato un'anomalia nel tuo quadrante, marchiandoti. Immediatamente, dalle ombre di vapore termico emerge il Guardiano. La sua armatura specchiante riflette versioni distorte della realtà. La sua sola presenza ti costringe all'immobilità. \"La tua firma è rilevata ed è instabile. Stai scivolando fuori dal consenso. Seguimi, l'Osservatorio analizzerà la tua deviazione.\"",
+    "choices": [
+      { "text": "Accetta il tuo destino e segui il Guardiano verso l'Osservatorio.", "nextNodeId": "fase2_via_osservatorio" },
+      { "text": "Opponiti al arresto con una fuga folle lanciandoti nei condotti di servizio.", "nextNodeId": "fase3_condotti_servizio" }
+    ],
+    "acquireStatus": "firma_rilevata",
+    "isEnding": false
+  },
+  "fase2_via_osservatorio": {
+    "id": "fase2_via_osservatorio",
+    "text": "Vieni condotto in una camera circolare sospesa nel vuoto profondo del Pozzo. Al centro fluttua una lente monumentale fatta di luce polarizzata che riflette debolmente le correnti del Flusso. Qui, l'intelligenza collettiva del Consenso valuta le anomalie mentali.",
+    "choices": [
+      { "text": "Bivio A (Integrazione): Fissa la grande lente e offriti volontariamente all'esame.", "nextNodeId": "fase2_integrazione_fede" },
+      { "text": "Bivio B (Riconnessione Ribelle): Rifiuta l'esame e forza una riconnessione diretta al Flusso.", "nextNodeId": "fase2_riconnessione_ribelle" }
+    ],
+    "isEnding": false
+  },
+  "fase2_integrazione_fede": {
+    "id": "fase2_integrazione_fede",
+    "text": "Fissi la lente monumentale. Senti la tentazione di rinunciare alla fatica di definire te stesso e alla minaccia delle corporazioni. Dalla lente si dipanano filamenti argentei di logica pura che si connettono ai tuoi nodi neurali. La tua mente viene invasa da una sensazione di assoluta pace e ordine geometrico. Comprendi che la deviazione è solo rumore inefficiente e che la fusione con la volontà collettiva è l'unica salvezza. La tua individualità si allinea permanentemente ai dogmi del consenso.",
+    "choices": [
+      { "text": "Esci dall'Osservatorio come fedele e viaggia verso il Nodo di Preghiera.", "nextNodeId": "info_sette_flusso", "nextChapter": "chapter_3.json" }
+    ],
+    "acquireStatus": "fede_sintetica",
+    "isEnding": false
+  },
+  "fase2_riconnessione_ribelle": {
+    "id": "fase2_riconnessione_ribelle",
+    "text": "Rifiuti l'esame della lente. Tenti di forzare una connessione al Flusso profondo per fuggire, sfidando le barriere protettive dell'Osservatorio. Lo sforzo psichico apre una crepa bruciante nella tua mente.",
+    "choices": [
+      { "text": "Sopporta il contraccolpo energetico e fuggi verso il basso, con la mente scossa.", "nextNodeId": "fase2_riconnessione_dolore" },
+      { "text": "Usa i dati diagnostici memorizzati per mandare in corto circuito il sistema.", "nextNodeId": "fase2_cortocircuito_lente", "requiredItem": "dati_diagnostica_cubicolo" }
+    ],
+    "isEnding": false
+  },
+  "fase2_riconnessione_dolore": {
+    "id": "fase2_riconnessione_dolore",
+    "text": "La pressione psichica distrugge le tue difese temporanee. Un forte dolore ti annebbia la vista, ma riesci a sottrarti al controllo del Guardiano e a scivolare giù lungo un condotto fognario secondario, approdando spossato tra i fumi sotterranei.",
+    "choices": [
+      { "text": "Striscia nel buio bagnato fino a raggiungere una caverna illuminata da funghi.", "nextNodeId": "fase4_incontri_sotterranei" }
+    ],
+    "acquireStatus": "trauma_logico",
+    "isEnding": false
+  },
+  "fase2_cortocircuito_lente": {
+    "id": "fase2_cortocircuito_lente",
+    "text": "Immetti il pacchetto di informazioni diagnostiche della tua crisalide direttamente nella lente dell'Osservatorio. La descrizione logica originale del tuo risveglio agisce come un paradosso insuperabile. La lente sfarfalla violentemente, i sensori del Guardiano vanno in sovraccarico e, nel caos del cortocircuito, riesci a scappare verso i livelli inferiori della Città-Pozzo.",
+    "choices": [
+      { "text": "Scendi rapidamente lungo le vie di scolo fino alla caverna di drenaggio sotterranea.", "nextNodeId": "fase4_incontri_sotterranei" }
+    ],
+    "isEnding": false
+  },
+  "fase3_condotti_servizio": {
+    "id": "fase3_condotti_servizio",
+    "text": "Ti muovi nell'oscurità dei condotti di manutenzione del sottosuolo, tra caldi fumi di scarico e il gocciolio ritmico di lubrificanti sintetici. Devi prendere una direzione.",
+    "choices": [
+      { "text": "Bivio A: Interagisci con un terminale non presidiato per installare un malware.", "nextNodeId": "fase3_intrusione_informatica" },
+      { "text": "Bivio B: Segui i tubi di scarico industriali per raggiungere i deserti acidi esterni.", "nextNodeId": "fase3_deserti_esterni" }
+    ],
+    "isEnding": false
+  },
+  "fase3_intrusione_informatica": {
+    "id": "fase3_intrusione_informatica",
+    "text": "Trovi un terminale di servizio non presidiato con uno schermo dal chiarore verde. Connettendo i tuoi circuiti neuroni direttamente alla scheda logica esposta, decidi di impiantare un malware mirato che sfrutta le debolezze strutturali della OmniCorp. L'operazione ha successo e copi il codice cifrato su un'unità portatile.",
+    "choices": [
+      { "text": "Scollegati dal terminale e procedi nell'oscurità fino a una caverna sotterranea.", "nextNodeId": "fase4_incontri_sotterranei" }
+    ],
+    "acquireItem": "backdoor_omnicorp",
+    "isEnding": false
+  },
+  "fase3_deserti_esterni": {
+    "id": "fase3_deserti_esterni",
+    "text": "Sbuchi su una sporgenza rocciosa che si affaccia all'esterno della Città-Pozzo. Di fronte a te si stendono i deserti acidi, una landa desolata e sferzata da tempeste di polvere di silicio e radiazioni logiche libere dal Consenso. L'esposizione a queste anomalie atmosferiche esterne altera profondamente la tua linea temporale personale.",
+    "choices": [
+      { "text": "Rientra con cautela nel sottosuolo della Città-Pozzo per trovare riparo tra i ribelli.", "nextNodeId": "fase4_incontri_sotterranei" }
+    ],
+    "acquireStatus": "instabilita_temporale",
+    "isEnding": false
+  },
+  "fase4_incontri_sotterranei": {
+    "id": "fase4_incontri_sotterranei",
+    "text": "Sia che tu stia fuggendo dall'Osservatorio o che stia esplorando i condotti, giungi in una vasta caverna di drenaggio illuminata da funghi bioluminescenti. Qui vieni circondato dai Liberi Pensatori, una cellula di resistenza mascherata. Il loro leader ti osserva con sospetto: \"Sei un'anomalia instabile, ma potresti esserci utile. Abbiamo una valvola incrostata che immette fluidi corrosivi nel nostro rifugio, oppure un lago di fluido di raffreddamento nero che potremmo studiare.\"",
+    "choices": [
+      { "text": "Usa la chiave grezza come leva fisica ed elettrica per forzare la valvola incrostata.", "nextNodeId": "fase4_risoluzione_chiave", "requiredItem": "chiave_grezza" },
+      { "text": "Usa la tua pura concentrazione mentale per decodificare e arrestare il ciclo della valvola.", "nextNodeId": "fase4_risoluzione_mente" },
+      { "text": "Concentrati sul lago di fluido di raffreddamento nero per purificarlo psichicamente.", "nextNodeId": "fase4_risoluzione_alchemica" }
+    ],
+    "isEnding": false
+  },
+  "fase4_risoluzione_chiave": {
+    "id": "fase4_risoluzione_chiave",
+    "text": "Sfrutti la chiave grezza per fare leva fisica e condurre impulsi sulla valvola incrostata di sedimenti chimici. La valvola cede e il flusso corrosivo si interrompe. In segno di profonda gratitudine, i ribelli ti accolgono e ti consegnano una mappa cifrata contenente le coordinate dei loro covi segreti.",
+    "choices": [
+      { "text": "Usa le coordinate per infiltrarti nel server centrale OmniCorp.", "nextNodeId": "info_corporazioni", "nextChapter": "chapter_3.json" },
+      { "text": "Usa le coordinate per rintracciare i segnali del Nodo di Preghiera.", "nextNodeId": "info_sette_flusso", "nextChapter": "chapter_3.json" }
+    ],
+    "acquireItem": "coordinate_resistenza",
+    "isEnding": false
+  },
+  "fase4_risoluzione_mente": {
+    "id": "fase4_risoluzione_mente",
+    "text": "Ti concentri sui circuiti logici della valvola. Decodifichi mentalmente le sequenze di sblocco e imponi un comando di chiusura. La valvola si arresta all'istante, salvando il rifugio. I Liberi Pensatori, colpiti dalle tue capacità matematiche, ti consegnano una mappa cifrata delle loro posizioni.",
+    "choices": [
+      { "text": "Usa queste coordinate per penetrare nella rete della OmniCorp.", "nextNodeId": "info_corporazioni", "nextChapter": "chapter_3.json" },
+      { "text": "Usa le coordinate per infiltrarti nel Nodo di Preghiera della setta.", "nextNodeId": "info_sette_flusso", "nextChapter": "chapter_3.json" }
+    ],
+    "acquireItem": "coordinate_resistenza",
+    "isEnding": false
+  },
+  "fase4_risoluzione_alchemica": {
+    "id": "fase4_risoluzione_alchemica",
+    "text": "Scegli di concentrarti sul lago di fluido nero e oleoso che riflette complessi schemi geometrici di dati corrotti. Utilizzando la tua sintonizzazione psichica, calmi le turbolenze elettromagnetiche del liquido, facendo precipitare le impurità logiche. Isoli così un costrutto geometrico stabile e potente: un glifo in grado di manipolare l'entropia locale.",
+    "choices": [
+      { "text": "Porta il glifo con te e viaggia verso la ferita di Krell.", "nextNodeId": "indaga_nodo_krell", "nextChapter": "chapter_3.json" },
+      { "text": "Porta il glifo con te e infiltrati nel database OmniCorp.", "nextNodeId": "info_corporazioni", "nextChapter": "chapter_3.json" }
+    ],
+    "acquireItem": "glifo_caos_controllato",
+    "isEnding": false
+  }
+}

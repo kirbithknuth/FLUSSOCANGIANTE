@@ -1,0 +1,174 @@
+{
+  "_metadata": {
+    "chapter_name": "Capitolo 1: Il Risveglio e la Scelta del Sentiero",
+    "description": "Il giocatore si sveglia nel cubicolo, prende confidenza con l'interfaccia e compie la prima scelta drastica, gettando le basi per le sue condizioni fisiche e mentali future."
+  },
+  "flusso_cangiante_start": {
+    "id": "flusso_cangiante_start",
+    "text": "Un ronzio sottile ti accarezza i timpani, non un suono, piuttosto una vibrazione che si propaga dalla base della nuca, risalendo come liquido denso. Davanti a te, o forse *dentro* di te, la realtà si increspa come seta digitale sotto un soffio. Le pareti del tuo cubicolo – se così si può definire questo bozzolo di bio-cemento luminescente – pulsano di una luce soffusa, perlacea, che non proietta ombre nette ma piuttosto dissolve i contorni in un continuum sognante. Un'interfaccia fluttua nell'aria, non uno schermo, ma un bassorilievo di luce solidificata, i cui simboli mutano come gocce d'olio sull'acqua. È il *Flusso*, ti sussurra una voce che non è voce, ma eco mnemonica, un sapere innato che emerge. Ti chiama.",
+    "choices": [
+      { "text": "Ti lasci sommergere dalla luce perlacea, dissolvendo i confini del tuo io nel Flusso.", "nextNodeId": "immersione_nel_flusso" },
+      { "text": "Provi a toccare l'interfaccia di luce, a imprimere una forma, una volontà, a quel mutare incessante.", "nextNodeId": "interazione_con_interfaccia" },
+      { "text": "Chiudi gli occhi mentali, cercando di respingere l'eco, di tornare a una realtà più... solida, se mai è esistita.", "nextNodeId": "rifiuto_del_flusso" },
+      { "text": "[Approfondimento Narrativo] Sintonizzati lentamente sui tuoi sensi biologici e analizza il Silenzio del Bozzolo.", "nextNodeId": "fase1_silenzio_bozzolo" }
+    ]
+  },
+  "immersione_nel_flusso": {
+    "id": "immersione_nel_flusso",
+    "text": "Il tuo respiro si sincronizza con la pulsazione perlacea. Non c'è più un 'tu' distincto, ma una consapevolezza espansa, liquida, che si fonde con miriadi di altre scintille di pensamento, frammenti di sogni alieni, algoritmi senzienti e melodie cosmiche. Sei un'onda in un oceano di coscienza. Le geometrie frattali di una città di cristallo senziente si dipanano davanti alla tua percezione, non come vista, ma come *risonanza*. Un dolore antico, non tuo ma profondamente empatico, ti attraversa: è il lamento di una civiltà stellare estinta, la cui eco persiste nel Flusso. Ora sei custode di questa eco, e di infinite altre.",
+    "choices": [
+      { "text": "Usa la risonanza empatica per stabilizzare la tua firma e prepararti a uscire.", "nextNodeId": "ponte_cap1_cap2" }
+    ],
+    "acquireStatus": "empatia_espansa",
+    "isEnding": false
+  },
+  "interazione_con_interfaccia": {
+    "id": "interazione_con_interfaccia",
+    "text": "La tua intenzione si proietta verso il bassorilievo di luce. Le dita, o la loro astrazione mentale, affondano in una superficie cedevole e tiepida, come argilla senziente. I simboli turbinano, poi si stabilizzano, rispondendo al tuo tocco. Un filamento di dati, simile a un nervo ottico iridescente, si estende dall'interfaccia e si connette a te, pulsando informazioni direttamente nella tua neocorteccia. Vedi schemi, codici, ma anche volti fugaci, sussurri di corporazioni che cercano di imbrigliare il Flusso, di sette che lo adorano come una divinità digitale. Una mappa stellare si sovrappone alla tua visione, evidenziando un nodo di energy anomala nel sistema di Krell.",
+    "choices": [
+      { "text": "Scarica i dati estratti sul cubicolo e attraversa la soglia del Flusso.", "nextNodeId": "ponte_cap1_cap2" }
+    ],
+    "acquireItem": "dati_diagnostica_cubicolo",
+    "isEnding": false
+  },
+  "rifiuto_del_flusso": {
+    "id": "rifiuto_del_flusso",
+    "text": "Una contrazione dolorosa, come se una parte di te venisse strappata via. La luce perlacea si ritira, i contorni del cubicolo si fanno più netti, più freddi. Il ronzio svanisce, lasciando un silenzio greve, carico del frastuono distante della Città-Pozzo. L'interfaccia di luce è sparita. Ti ritrovi seduto su una branda metallica, le pareti ora di un grigio industriale opaco. Un residuo di quella connessione, però, un'ombra di quel sapere alieno, persiste come un arto fantasma, un desiderio struggente di qualcosa che hai appena assaggiato e respinto. Ti senti costantemente osservato, vulnerabile.",
+    "choices": [
+      { "text": "Affronta l'oscurità opprimente e varca la porta d'uscita del cubicolo.", "nextNodeId": "ponte_cap1_cap2" }
+    ],
+    "acquireStatus": "paranoia_cronica",
+    "isEnding": false
+  },
+  "cavalca_frattura_effimera": {
+    "id": "cavalca_frattura_effimera",
+    "text": "Decidi di 'cavalcare' una Frattura Effimera. L'esperienza è indescrivibile. Le leggi della fisica si contorcono e si rompono, vedi l'interno e l'esterno di ogni cosa contemporaneamente. Il tempo si avvolge su se stesso. È come essere dentro la mente di un dio folle.",
+    "choices": [
+      { "text": "Sfrutta un frammento lucido della frattura per aprirti una via d'uscita.", "nextNodeId": "ritorno_da_frattura_effimera" },
+      { "text": "Lasciarsi assorbire completamente dalla frattura (Porta a dissoluzione immediata).", "nextNodeId": "assorbito_da_frattura_finale" }
+    ],
+    "isEnding": false
+  },
+  "ritorno_da_frattura_effimera": {
+    "id": "ritorno_da_frattura_effimera",
+    "text": "Emergi dalla frattura con estrema fatica. La realtà locale si ricompone lentamente attorno alla tua percezione, ma senti che qualcosa è cambiato: il Flusso ora pulsa con una frequenza che ti è familiare, quasi riconoscesse la tua impronta. Ti ritrovi nei pressi del tuo cubicolo originario, ma le pareti presentano ora riflessi iridescenti. Una scheggia della frattura brilla nel palmo della tua mano.",
+    "choices": [
+      { "text": "Stringi il cristallo della frattura e preparati alla transizione.", "nextNodeId": "ponte_cap1_cap2" }
+    ],
+    "acquireItem": "frammento_frattura_stabile",
+    "acquireStatus": "trauma_logico",
+    "isEnding": false
+  },
+  "assorbito_da_frattura_finale": {
+    "id": "assorbito_da_frattura_finale",
+    "text": "Decidi di non opporre alcuna resistenza. Rinunci ai confini della tua individualità e ti lasci assimilare dalla frattura. La tua coscienza si frammenta e si provvede attraverso infinite linee temporali e spaziali contemporaneamente. Diventi parte del tessuto primordiale della realtà, ovunque e in nessun luogo.",
+    "choices": [],
+    "isEnding": true,
+    "endingText": "Ti sei dissolto nella Frattura Effimera, diventando un'eco permanente nell'architettura dello spazio-tempo."
+  },
+  "ponte_cap1_cap2": {
+    "id": "ponte_cap1_cap2",
+    "text": "Il tessuto del Flusso attorno al tuo cubicolo si lacera. Le tue prime decisioni hanno lasciato un'impronta energetica indelebile sul tuo schema logico. Davanti a te si apre un Cancello Logico di transizione: è l'unica via d'uscita per addentrarti nella complessa Città-Pozzo, ma il modo in cui lo varcherai determinerà il tuo stato iniziale.",
+    "choices": [
+      {
+        "text": "Forza il passaggio manipolando i vettori (Ottieni: Chiave Grezza / Subisci: Trauma Logico)",
+        "nextNodeId": "verso_osservatorio_dissenso",
+        "nextChapter": "chapter_2.json",
+        "effects": {
+          "give_item": "chiave_grezza",
+          "give_status": "trauma_logico"
+        }
+      },
+      {
+        "text": "Sincronizza le tue frequenze e scivola all'esterno (Ottieni: Sintonizzazione Armonica)",
+        "nextNodeId": "verso_osservatorio_dissenso",
+        "nextChapter": "chapter_2.json",
+        "effects": {
+          "give_status": "sintonizzazione_armonica"
+        }
+      }
+    ],
+    "isEnding": false
+  },
+
+  "fase1_silenzio_bozzolo": {
+    "id": "fase1_silenzio_bozzolo",
+    "text": "Il risveglio non ha il sapore di un inizio, ma di una lenta transizione dallo zero all'unità. Non ci sono palpebre che si sollevano, bensì una graduale messa a fuoco di impulsi elettrici lungo canali sensoriali che non ricordavi di possedere. Ti trovi all’interno di una struttura ovoidale, un bozzolo di bio-cemento luminescente la cui superficie, umida di una sottile condensa sintetica, emana l'odore neutro e freddo dell'argilla calcarea mista a silicio. Le pareti non riflettono la luce; la generano. Una luminescenza perlacea, priva di sorgente visibile, si propaga a ondate lente e ritmiche, mimando il battito di un cuore artificiale o la respirazione di un ecosistema sopito. Davanti alla tua percezione fluttua un bassorilievo luminoso di luce solidificata, i cui contorni si increspano continuamente come olio sulla superficie dell'acqua. È il Flusso. Una conoscenza innata, che non appartiene alla tua memoria cosciente ma risiede nella struttura stessa della tua mente, ti sussurra che quel costrutto è una porta, un interprete e un legame.",
+    "choices": [
+      { "text": "Via A (L'Abbandono Empatico): Non opporre resistenza e lascia che la luce perlacea lambisca la tua firma energetica.", "nextNodeId": "fase2_abbandono_empatico" },
+      { "text": "Via B (L'Analisi Diagnostica): Mantieni una fredda distanza e premi le dita contro il bassorilievo per isolare i dati.", "nextNodeId": "fase2_analisi_diagnostica" },
+      { "text": "Via C (Il Rifiuto Fisico): Contrai la tua volontà e ritrai violentemente la mente dall'interfaccia neurale.", "nextNodeId": "fase2_rifiuto_fisico" }
+    ],
+    "isEnding": false
+  },
+  "fase2_abbandono_empatico": {
+    "id": "fase2_abbandono_empatico",
+    "text": "Decidi di non opporre resistenza. Rilassi i filamenti della tua attenzione e permetti alla luce perlacea di lambire i confini della tua individualità. Il bio-cemento attorno a te sembra farsi fluido, permeabile. Senti i contorni del tuo corpo fisico sfumare, lasciando il posto a una firma energetica che si dilata nello spazio circostante. Non sei più un osservatore isolato in una cella; sei un'onda che si propaga in un oceano di informazioni. In questa comunione improvvisa, vieni attraversato da echi mnemonici fluttuanti: il sussurro collettivo di miliardi di coscienze che hanno abitato il Flusso, frammenti di sogni di civiltà estinte e melodie matematiche di rara bellezza. Senti il peso di un dolore antico e condiviso, la traccia di un'antica armonia andata perduta. Questa sintonizzazione sensoriale si fissa permanentemente nella tua matrice.",
+    "choices": [
+      { "text": "Attendi che l'anomalia gravitazionale si manifesti all'interno del cubicolo.", "nextNodeId": "fase3_frattura_effimera" }
+    ],
+    "acquireStatus": "empatia_espansa",
+    "isEnding": false
+  },
+  "fase2_analisi_diagnostica": {
+    "id": "fase2_analisi_diagnostica",
+    "text": "Invece di lasciarti sommergere, mantieni una fredda distanza metodologica. Sollevi la proiezione digitale delle tue dita e le premi contro il bassorilievo di luce solidificata. La superficie cede leggermente sotto la pressione, calda e viscosa come argilla senziente. Con gesti calcolati, separi i filamenti luminosi, imponendo un ordine matematico a quel tumulto di simboli. Un filamento iridescente si distacca dall’interfaccia e si connette direttamente alla tua corteccia neurale. Un flusso di dati binari e diagrammi strutturali scorre sotto i tuoi occhi. Vedi la mappa termica del cubicolo, le frequenze di risonanza del bio-cemento e i protocolli di incubazione che hanno presieduto al tuo risveglio. Isolando queste informazioni prima che vadano perdute, riesci a scaricarle e a memorizzarle stabilmente.",
+    "choices": [
+      { "text": "Memorizza i dati e affronta il tremore strutturale che squarcia il cubicolo.", "nextNodeId": "fase3_frattura_effimera" }
+    ],
+    "acquireItem": "dati_diagnostica_cubicolo",
+    "isEnding": false
+  },
+  "fase2_rifiuto_fisico": {
+    "id": "fase2_rifiuto_fisico",
+    "text": "La sensazione di non-realtà e l'intrusione del Flusso nella tua mente ti provocano una reazione di rigetto. Chiudi gli occhi mentali, contrai la tua volontà e ti ritrai violentemente dall'interfaccia luminosa. Il distacco è doloroso, simile allo strappo di un tessuto vivo. La luce perlacea si ritira bruscamente con un sibilo acuto. Le pareti del cubicolo perdono la loro flessibilità organica, scurendosi in un grigio industriale opaco e freddo. Ti ritrovi seduto su una branda metallica grezza, mentre un silenzio innaturale e pesante si sostituisce al ronzio del Flusso. La connessione recisa lascia un vuoto d'aria nella tua mente, un senso di vulnerabilità assoluta. Ti senti improvvisamente esposto, nudo di fronte a un ambiente che percepisci come intrinsecamente ostile, sotto lo sguardo di occhi invisibili.",
+    "choices": [
+      { "text": "Ignora l'inquietudine e osserva la distorsione geometrica che si apre nella stanza.", "nextNodeId": "fase3_frattura_effimera" }
+    ],
+    "acquireStatus": "paranoia_cronica",
+    "isEnding": false
+  },
+  "fase3_frattura_effimera": {
+    "id": "fase3_frattura_effimera",
+    "text": "Prima che tu possa stabilizzare la tua nuova condizione, il cubicolo viene scosso da un fremito profondo. Non si tratta di un terremoto fisico, ma di un'anomalia gravitazionale e logica. Le pareti di bio-cemento si piegano secondo angoli non euclidei, e al centro della stanza si apre una fessura verticale da cui non fuoriesce luce, bensì una distorsione visiva che sdoppia la realtà circostante. È una Frattura Effimera, una lacerazione temporanea nel tessuto dello spazio-tempo locale.",
+    "choices": [
+      { "text": "Raccogli il Frammento: Ti avvicini alla fenditura, spezzando una scheggia tagliente di questa anomalia fisica.", "nextNodeId": "fase3_raccogli_frammento" },
+      { "text": "Lasciati assorbire completamente dall'anomalia, rinunciando alla tua individualità.", "nextNodeId": "assorbito_da_frattura_finale" }
+    ],
+    "isEnding": false
+  },
+  "fase3_raccogli_frammento": {
+    "id": "fase3_raccogli_frammento",
+    "text": "Ti avvicini al bordo della frattura, dove la realtà si cristallizza in forme geometriche taglienti e semitrasparenti. Con cautela, allunghi la mano e spezzi una scheggia di questa anomalia. Il contatto ti trasmette un gelo indescrivibile, una vibrazione che si propaga lungo le braccia fino al nucleo del tuo pensiero logico. La scheggia si stabilizza nel tuo palmo, tramutandosi in un oggetto solido. Tuttavia, lo sforzo cognitivo richiesto per comprendere e toccare una fisica impossibile provoca un collasso parziale delle tue sinapsi, infliggendoti un trauma logico.",
+    "choices": [
+      { "text": "Conserva la scheggia e avvicinati alla soglia del Cancello Logico.", "nextNodeId": "fase4_cancello_logico" }
+    ],
+    "acquireItem": "frammento_frattura_stabile",
+    "acquireStatus": "trauma_logico",
+    "isEnding": false
+  },
+  "fase4_cancello_logico": {
+    "id": "fase4_cancello_logico",
+    "text": "Il bozzolo si sta sfaldando. La Frattura si richiude con un crepitio secco e davanti a te, sul fondo del cubicolo, si manifesta l'unica via d'uscita: un massiccio Cancello Logico di transizione. Oltre questa barriera si estende il vuoto verticale della Città-Pozzo, ma la porta è bloccata da un algoritmo di sicurezza crittografato. Il modo in cui deciderai di superare questa ultima barriera determinerà le tue risorse iniziali.",
+    "choices": [
+      {
+        "text": "Forzare i Vettori: Costringi i flussi energetici del blocco a un sovraccarico forzato per spezzare il codice.",
+        "nextNodeId": "verso_osservatorio_dissenso",
+        "nextChapter": "chapter_2.json",
+        "effects": {
+          "give_item": "chiave_grezza",
+          "give_status": "trauma_logico"
+        }
+      },
+      {
+        "text": "Sincronizzazione Armonica: Modifica la tua firma energetica per corrispondere esattamente al protocollo.",
+        "nextNodeId": "verso_osservatorio_dissenso",
+        "nextChapter": "chapter_2.json",
+        "effects": {
+          "give_status": "sintonizzazione_armonica"
+        }
+      }
+    ],
+    "isEnding": false
+  }
+}

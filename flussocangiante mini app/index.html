@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Il Flusso Cangiante — Mini App</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="crt-enabled">
+
+  <!-- Vignetta / Effetti di stato mentali a schermo intero -->
+  <div id="psyche-overlay" class="psyche-overlay"></div>
+  <div id="scanlines" class="scanlines"></div>
+
+  <div class="app-shell">
+    <!-- HUD SUPERIORE -->
+    <header class="hud-header">
+      <div class="hud-top-row">
+        <div class="avatar-wrapper" id="avatar-wrapper" title="Stato del Protagonista">
+          <div class="protagonist-sprite" id="protagonist-sprite"></div>
+        </div>
+
+        <div class="hud-identity">
+          <div class="hud-title-line">
+            <span class="game-title">IL FLUSSO CANGIANTE</span>
+            <span class="chapter-pill" id="chapter-pill">CAP. I</span>
+          </div>
+          <div class="act-subtitle" id="act-subtitle">ATTO 1: Il Bozzolo di Bio-Cemento</div>
+
+          <div class="sanity-row">
+            <span class="sanity-label" id="sanity-label">STABILITÀ PSICHICA: 100%</span>
+            <span class="tracking-alert hidden" id="tracking-alert">⚠ TRACCIAMENTO OMNICORP</span>
+          </div>
+          <div class="sanity-bar-bg">
+            <div class="sanity-bar-fill" id="sanity-bar-fill" style="width: 100%;"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Barra veloce stati attivi + pulsanti utility -->
+      <div class="hud-bottom-row">
+        <div class="active-badges" id="active-badges">
+          <span class="badge-neutral">BIOMETRIA STABILE</span>
+        </div>
+
+        <div class="hud-actions">
+          <button class="icon-btn" id="btn-audio" title="Audio Synth">🔊</button>
+          <button class="icon-btn" id="btn-diagnostics" title="Diagnostica e Inventario">⚙️</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- FINESTRA VISIVA DELL'ATTO + HOTSPOT PERCEZIONE -->
+    <section class="scene-frame" id="scene-frame">
+      <img id="scene-image" class="scene-image hidden" alt="Scenario Atto" />
+      <div id="scene-placeholder" class="scene-placeholder">
+        <div class="placeholder-grid"></div>
+        <div class="placeholder-content">
+          <span class="placeholder-tag" id="placeholder-tag">SETTORE NON MAPPATO</span>
+          <p class="placeholder-desc" id="placeholder-desc"></p>
+        </div>
+      </div>
+      <div class="scene-caption">
+        <span id="scene-act-badge">ATTO 1</span>
+        <span class="hotspot-hint hidden" id="hotspot-hint">👁️ Segnali rilevabili</span>
+      </div>
+      <div id="hotspots-layer" class="hotspots-layer"></div>
+    </section>
+
+    <!-- NOTIFICHE DI SISTEMA / ACQUISIZIONI / ANALYTICS -->
+    <div id="alert-toast" class="alert-toast hidden"></div>
+
+    <!-- TERMINALE NARRATIVO -->
+    <main class="terminal-box" id="terminal-box" title="Tocca per completare il testo">
+      <div class="terminal-header-bar">
+        <span>╔═ TERMINALE DEL FLUSSO v2.0</span>
+        <span class="skip-hint" id="skip-hint">[TOC = SALTA]</span>
+      </div>
+
+      <div id="logic-header" class="logic-header hidden"></div>
+      <div id="terminal-content" class="terminal-content"></div>
+      <div id="cognitive-whisper" class="cognitive-whisper hidden"></div>
+
+      <div class="terminal-footer-bar">
+        <span>╚═══════════════════════════════</span>
+        <span id="node-debug-id" class="node-id-tag"></span>
+      </div>
+    </main>
+
+    <!-- SCELTE -->
+    <section id="choices-container" class="choices-container"></section>
+  </div>
+
+  <!-- MODALE DIAGNOSTICA / INVENTARIO / ARCHIVIO -->
+  <div id="modal-backdrop" class="modal-backdrop hidden">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <h2>⚙️ DIAGNOSTICA DEL FLUSSO</h2>
+        <button class="close-btn" id="btn-close-modal">✕</button>
+      </div>
+
+      <div class="modal-tabs">
+        <button class="tab-btn active" data-tab="tab-inventory">🎒 Inventario</button>
+        <button class="tab-btn" data-tab="tab-psyche">🧠 Mente & Stati</button>
+        <button class="tab-btn" data-tab="tab-archive">🏆 Archivio</button>
+      </div>
+
+      <div class="modal-body">
+        <!-- TAB INVENTARIO -->
+        <div id="tab-inventory" class="tab-panel active">
+          <div id="inventory-list" class="item-list"></div>
+          <div id="item-inspector" class="inspector-card hidden"></div>
+        </div>
+
+        <!-- TAB MENTE & STATI -->
+        <div id="tab-psyche" class="tab-panel">
+          <div class="stats-grid">
+            <div class="stat-card">
+              <span class="stat-name">🔮 SINTONIA</span>
+              <span class="stat-val" id="stat-sintonia">25</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-name">💾 LOGICA</span>
+              <span class="stat-val" id="stat-logica">30</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-name">👁️ PERCEZIONE</span>
+              <span class="stat-val" id="stat-percezione">40</span>
+            </div>
+          </div>
+
+          <h3 class="section-sub">Stati Cognitivi Attivi</h3>
+          <div id="statuses-list" class="item-list"></div>
+          <div id="status-inspector" class="inspector-card hidden"></div>
+        </div>
+
+        <!-- TAB ARCHIVIO & OPZIONI -->
+        <div id="tab-archive" class="tab-panel">
+          <div class="archive-summary" id="archive-summary"></div>
+          <div id="endings-list" class="endings-list"></div>
+
+          <div class="settings-box">
+            <label class="toggle-row">
+              <span>Effetto Scanline CRT</span>
+              <input type="checkbox" id="toggle-crt" checked />
+            </label>
+            <label class="toggle-row">
+              <span>Scrittura Terminale Animata</span>
+              <input type="checkbox" id="toggle-typewriter" checked />
+            </label>
+          </div>
+
+          <button class="danger-btn" id="btn-reset-game">🔄 Ricomincia l'Avventura</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/game-data.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
